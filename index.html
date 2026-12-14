@@ -204,6 +204,7 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
 @media (max-width:380px){.brand-tag{font-size:.58rem;letter-spacing:.14em}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <!-- Reusable emblem: cross with balanced scales of justice -->
@@ -227,7 +228,7 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="Biblical Justice — top of page">
+    <a class="brand" href="index.html" aria-label="Biblical Justice — Home">
       <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#emblem"/></svg>
       <span><span class="brand-name">Biblical Justice</span><span class="brand-tag">Equal justice under God’s law</span></span>
     </a>
@@ -237,9 +238,10 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
     </label>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
-        <li><a href="#mission">Mission</a></li>
-        <li><a href="#abolition">Abolition of Abortion</a></li>
-        <li><a href="#upcoming">Upcoming</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="tracker.html">Bill Tracker</a></li>
+        <li><a href="knowledge-base.html">Knowledge Base</a></li>
         <li><a href="#connect">Connect</a></li>
       </ul>
     </nav>
@@ -362,17 +364,15 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
 <section class="section" id="upcoming" aria-labelledby="upcoming-title">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">On the Horizon</span>
-      <h2 id="upcoming-title">Upcoming content</h2>
-      <p class="lead">New sections are being prepared to help Christians understand, pray, and act for biblical justice.</p>
+      <span class="eyebrow">This Week</span>
+      <h2 id="upcoming-title">Latest updates</h2>
+      <p class="lead">This week’s featured developments on the abolition of abortion and the protection of preborn children, each linked to its public source.</p>
+    </div>
+    <div class="week-preview" data-week-preview>
+      <noscript><p class="noscript-note">See the latest updates on the <a href="updates.html">Updates</a> page.</p></noscript>
+      <p><a href="updates.html">See all updates →</a></p>
     </div>
     <div class="card-grid">
-      <article class="card">
-        <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="8" y="6" width="32" height="36" rx="2"/><path d="M15 16h18M15 23h18M15 30h12"/></svg>
-        <h3>Abolition Updates</h3>
-        <p>Legislative activity, court cases, and events related to the protection of preborn children, each linked to its public source.</p>
-        <span class="soon">Coming soon</span>
-      </article>
       <article class="card">
         <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M6 9h14a5 5 0 0 1 4 2 5 5 0 0 1 4-2h14v28H28a5 5 0 0 0-4 2 5 5 0 0 0-4-2H6z"/><path d="M24 11v28"/></svg>
         <h3>Biblical Resources</h3>
@@ -432,9 +432,11 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
       <div>
         <h2>Explore</h2>
         <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="#mission">Mission</a></li>
-          <li><a href="#abolition">Abolition of Abortion</a></li>
-          <li><a href="#upcoming">Upcoming Content</a></li>
+          <li><a href="updates.html">Updates</a></li>
+          <li><a href="tracker.html">Bill Tracker</a></li>
+          <li><a href="knowledge-base.html">Knowledge Base</a></li>
           <li><a href="#connect">Connect</a></li>
         </ul>
       </div>
@@ -450,6 +452,7 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
     </div>
     <div class="footer-bottom">
       <span>© 2026 Biblical Justice · justiceinit.org</span>
+      <span class="lsb-notice">External links are provided for reference and do not imply endorsement of the linked site or its viewpoint.</span>
       <span class="lsb-notice">Scripture quotations taken from the (LSB®) Legacy Standard Bible®, Copyright © 2021 by The Lockman Foundation. Used by permission. All rights reserved. Managed in partnership with Three Sixteen Publishing Inc. <a href="https://www.lsbible.org" target="_blank" rel="noopener noreferrer">LSBible.org</a> and <a href="https://316publishing.com" target="_blank" rel="noopener noreferrer">316publishing.com</a>.</span>
     </div>
   </div>
@@ -463,5 +466,6 @@ a.social:hover{background:rgba(201,162,77,.12);color:var(--parchment)}
   document.querySelectorAll('#site-nav a').forEach(function(a){a.addEventListener('click',function(){t.checked=false;});});
 })();
 </script>
+<script src="js/camps.js" defer></script>
 </body>
 </html>

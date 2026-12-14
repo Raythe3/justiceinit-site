@@ -1,0 +1,3097 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-14",
+  "source": "Abortion Camps Monitor: digests/2026-12-07-baseline.md, digests/2026-12-14-weekly.md, kb/events.csv, kb/legislation.csv",
+  "latest_digest": "2026-12-14",
+  "digests": [
+    {
+      "id": "2026-12-14",
+      "kind": "weekly",
+      "title": "Week of December 7–14, 2026",
+      "period_start": "2026-12-07",
+      "period_end": "2026-12-14",
+      "overview": "Ohio was the busiest state this week. On Dec 11 Governor DeWine signed two incremental pro-life bills, HB 324 and HB 347, and the ACLU of Ohio said it will sue. Abolitionists saw the first-ever hearing on Ohio's equal-protection bill, HB 370, on Dec 8, and South Carolina prefiled a new equal-protection bill, H 3081. Two Tennessee counties have equal-protection resolutions headed to votes, on Dec 17 and Dec 21. Pro-choice groups focused on their 2027–28 agenda and an Arizona court ruling, and interstate abortion-pill litigation moved forward at the Supreme Court and in South Dakota."
+    },
+    {
+      "id": "2026-12-07",
+      "kind": "baseline",
+      "title": "Baseline digest: September 8 – December 7, 2026",
+      "period_start": "2026-09-08",
+      "period_end": "2026-12-07",
+      "overview": "The baseline digest covers roughly the three months before Dec 7, 2026, including the Nov 3 midterm elections, when Nevada and Virginia voters approved constitutional abortion amendments and Missouri and Idaho voters rejected abortion measures. It also records earlier developments from the four years since December 2022, such as the 2022–2024 ballot measures and equal-protection bills introduced in several states."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-08-001",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-08",
+      "camp": "pro-life",
+      "type": "rally",
+      "title": "National Right to Life and Georgia Life Alliance schedule “Life at the Party” event in Atlanta",
+      "summary": "A “Life at the Party” fundraiser and event was scheduled for Dec 8 at the Fox Theatre in Atlanta.",
+      "jurisdiction": "Georgia",
+      "sources": [
+        {
+          "name": "NRL News Today",
+          "url": "https://nrlc.org/nrlnewstoday/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 1
+    },
+    {
+      "id": "2026-12-07-002",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-07",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Foundation to Abolish Abortion announces Ohio HB 370 hearing for Dec 8",
+      "summary": "The Foundation to Abolish Abortion said in a post on X on Dec 7 that Ohio HB 370 was scheduled for a hearing the morning of Dec 8. The announcement was not verified against the legislature calendar at the time; the hearing was later confirmed.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion on X",
+          "url": "https://x.com/AbolitionistFAA/status/2129946557994987613"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 2,
+      "held_reason": "Unverified when logged (announcement only); superseded by the confirmed Dec 8 hearing."
+    },
+    {
+      "id": "2026-12-06-003",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-06",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Bermuda Senate reported to have passed a measure expanding abortion",
+      "summary": "Live Action reported that Bermuda's Senate passed a measure to expand abortion. The primary source was not read.",
+      "jurisdiction": "Bermuda (international)",
+      "sources": [
+        {
+          "name": "Live Action",
+          "url": "https://www.liveaction.org/news"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 3,
+      "held_reason": "Secondary report; primary source not read. Later House passage (Dec 12) is published."
+    },
+    {
+      "id": "2026-12-04-004",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-04",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Center for Reproductive Rights urges Congress to pass a nationwide abortion-rights bill",
+      "summary": "A Center for Reproductive Rights post on X promoted its president's call for Congress to pass a bill protecting abortion rights nationwide.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights on X",
+          "url": "https://x.com/ReproRights/status/2128890834133070167"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 4
+    },
+    {
+      "id": "2026-12-04-005",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-04",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Virginia judge declines to block certification of reproductive-rights amendment, lets challenge continue",
+      "summary": "A Tazewell County judge denied a request to block certification of the Nov 3 results, set for Dec 7, but also denied the state's motion to dismiss the challenge to the reproductive-rights amendment. A separate challenge was rejected in Bedford County in July.",
+      "jurisdiction": "Virginia",
+      "sources": [
+        {
+          "name": "Patch",
+          "url": "https://patch.com/virginia/across-va/va-abortion-rights-amendment-can-move-forward-after-judges-ruling"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 5
+    },
+    {
+      "id": "2026-12-04-006",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-04",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Foundation to Abolish Abortion says some pro-life groups work against equal-protection bills",
+      "summary": "The Foundation to Abolish Abortion said in a post on X that pro-life groups emphasizing federal action are “working in conservative states against equal protection” bills.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion on X",
+          "url": "https://x.com/AbolitionistFAA/status/2128983233953972496"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abolition-and-pro-life",
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 6
+    },
+    {
+      "id": "2026-12-04-007",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-04",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Live Action reports UK figures on abortion",
+      "summary": "A Live Action headline reported that a UK report says 1 in 3 pregnancies end in abortion, most by pill at home. The source report was not read.",
+      "jurisdiction": "UK (international)",
+      "sources": [
+        {
+          "name": "Live Action",
+          "url": "https://www.liveaction.org/news"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 7,
+      "held_reason": "Secondary report; source report not read."
+    },
+    {
+      "id": "2026-12-03-008",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-03",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Kansans for Life reports Kansas abortions fell 10.4% in 2025",
+      "summary": "Kansans for Life, a National Right to Life affiliate, said reported Kansas abortions fell 10.4% from 2024 to 2025, citing newly released state figures.",
+      "jurisdiction": "Kansas",
+      "sources": [
+        {
+          "name": "NRL News Today",
+          "url": "https://nrlc.org/nrlnewstoday/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Figures as reported by Kansans for Life and National Right to Life.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 8
+    },
+    {
+      "id": "2026-12-03-009",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-03",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "Foundation to Abolish Abortion seeks to expand its team for 2027 state bills",
+      "summary": "Foundation to Abolish Abortion posts on X sought funds and staff, including Legislative Liaison and Grassroots Coordinator roles, to support more state bills in 2027.",
+      "jurisdiction": "United States (multi-state)",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion on X",
+          "url": "https://x.com/AbolitionistFAA/status/2128610229508284712"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 9
+    },
+    {
+      "id": "2026-12-02-010",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-02",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio Senate passes HB 485, the Baby Olivia Act, 23–9",
+      "summary": "The Ohio Senate passed HB 485, the Baby Olivia Act, 23–9. It requires a fetal-development video for grades 5–12. Live Action issued a press release applauding passage.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "NRL News Today",
+          "url": "https://nrlc.org/nrlnewstoday/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 10
+    },
+    {
+      "id": "2026-12-01-011",
+      "digest_id": "2026-12-07",
+      "date": "2026-12-01",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Americans United for Life asks Supreme Court to hear Louisiana v. New York",
+      "summary": "Americans United for Life filed an amicus brief urging the Supreme Court to hear Louisiana v. New York, a challenge to the shield laws of New York, California and Massachusetts.",
+      "jurisdiction": "U.S. Supreme Court",
+      "sources": [
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/01/pro-life-group-asks-supreme-court-to-stop-laws-enabling-mail-order-abortions/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 11
+    },
+    {
+      "id": "2026-11-30-012",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-30",
+      "camp": "pro-choice",
+      "type": "campaign",
+      "title": "Center for Reproductive Rights urges Poland to shield people from abortion-related prosecutions",
+      "summary": "A Center for Reproductive Rights post on X urged the Polish government to adopt interim measures protecting people from abortion-related criminal investigations and prosecutions.",
+      "jurisdiction": "Poland (international)",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights on X",
+          "url": "https://x.com/ReproRights/status/2127458315630502163"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 12
+    },
+    {
+      "id": "2026-11-30-013",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-30",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Defendant states file brief opposing Louisiana v. New York at the Supreme Court",
+      "summary": "California and other defendant states filed a Brief in Opposition in Louisiana v. New York (No. 165 Orig.). The Court must first decide whether to grant leave to file.",
+      "jurisdiction": "U.S. Supreme Court",
+      "sources": [
+        {
+          "name": "U.S. Supreme Court",
+          "url": "https://www.supremecourt.gov/DocketPDF/22/22O165/434079/20261130164127096_No.%20165%20Orig.%20Br%20in%20Opposition.pdf"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 13
+    },
+    {
+      "id": "2026-11-30-014",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-30",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "End Abortion Now announces “End Abortion in Indiana” meeting for pastors and leaders",
+      "summary": "End Abortion Now announced an “End Abortion in Indiana” meeting for pastors and leaders.",
+      "jurisdiction": "Indiana",
+      "sources": [
+        {
+          "name": "End Abortion Now",
+          "url": "https://endabortionnow.com/press-release/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-response"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 14
+    },
+    {
+      "id": "2026-11-30-015",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-30",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Abortion-rights groups report on 2026 equal-protection bills",
+      "summary": "Reproductive Freedom for All's 2026 state legislative wrap-up says at least five states introduced abortion-as-homicide bills in 2026 and that personhood bills all failed. Pregnancy Justice's August 2026 recap lists homicide bills in Iowa, Illinois, Kentucky, Oklahoma and South Carolina and notes the Foundation to Abolish Abortion's record of 130 legislators.",
+      "jurisdiction": "United States (multi-state)",
+      "sources": [
+        {
+          "name": "Reproductive Freedom for All",
+          "url": "https://reproductivefreedomforall.org/wp-content/uploads/2026/11/ReproforAll_2026-StateLegWrapUp.pdf"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "As reported by Reproductive Freedom for All and Pregnancy Justice.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 15
+    },
+    {
+      "id": "2026-11-30-016",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-30",
+      "camp": "cross-camp",
+      "type": "legislation",
+      "title": "Poland's president vetoes two bills that would have eased abortion restrictions",
+      "summary": "Poland's president vetoed two bills that would have allowed abortion for fetal abnormalities and decriminalized assisting an abortion, preserving the near-total ban. Parliamentary elections are less than a year away, according to Politico.",
+      "jurisdiction": "Poland (international)",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 16
+    },
+    {
+      "id": "2026-11-29-017",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-29",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Democrats plan national abortion-rights push in the new Congress",
+      "summary": "The Washington Post reported that, after the midterms, Democrats plan to reintroduce national abortion-rights legislation in the new Congress, which is expected to fail without 60 Senate votes, and to pursue ending the Hyde Amendment through appropriations. In new trifecta states they plan to codify abortion rights, shield-law protections and telehealth access.",
+      "jurisdiction": "United States; Pennsylvania; Texas",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 17
+    },
+    {
+      "id": "2026-11-27-018",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-27",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Tennessean reports on Sullivan County resolution urging lawmakers to abolish abortion and “repent”",
+      "summary": "The Tennessean reported that Sullivan County will vote on a resolution urging Tennessee lawmakers to abolish abortion and “repent.” A First Amendment advocacy group condemned it.",
+      "jurisdiction": "Tennessee",
+      "sources": [
+        {
+          "name": "The Tennessean",
+          "url": "https://www.tennessean.com/story/news/religion/2026/11/27/sullivan-county-abolish-abortion-repent/92960837007/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-and-state"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 18
+    },
+    {
+      "id": "2026-11-25-019",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-25",
+      "camp": "pro-life",
+      "type": "campaign",
+      "title": "Live Action launches school-library and foster-care campaigns",
+      "summary": "Live Action announced “Baby Olivia Goes to School Libraries,” a board book for student audiences, and on Nov 17 launched its “Called to Care” foster-care campaign.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Live Action",
+          "url": "https://www.liveaction.org/press"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 19
+    },
+    {
+      "id": "2026-11-24-020",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-24",
+      "camp": "abolition",
+      "type": "rally",
+      "title": "Foundation to Abolish Abortion holds events at the University of Tennessee, Knoxville",
+      "summary": "The Foundation to Abolish Abortion thanked a student paper for covering its events at the University of Tennessee, Knoxville, including a debate framed as abolitionists versus incrementalists.",
+      "jurisdiction": "Tennessee ((Knoxville))",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion on X",
+          "url": "https://x.com/AbolitionistFAA/status/2125375856612646972"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 20
+    },
+    {
+      "id": "2026-11-24-021",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-24",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Spain to challenge Madrid law giving rights to unborn children",
+      "summary": "Reuters reported that Spain's government said it would challenge at the Constitutional Court a Madrid regional law giving rights to unborn children.",
+      "jurisdiction": "Spain (international)",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 21,
+      "held_reason": "Headline-level only."
+    },
+    {
+      "id": "2026-11-23-022",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-23",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Planned Parenthood Action Fund memo on the midterm results",
+      "summary": "A Planned Parenthood Action Fund memo said the election produced six new Democratic trifectas, broke nine Republican supermajorities and flipped six governorships, and summarized post-election abortion law in Missouri, Nevada, Virginia, Idaho and other states.",
+      "jurisdiction": "United States (multi-state)",
+      "sources": [
+        {
+          "name": "Planned Parenthood Action Fund",
+          "url": "https://www.plannedparenthoodaction.org/pressroom/memo-what-the-election-results-mean-2026"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 22
+    },
+    {
+      "id": "2026-11-23-023",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-23",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Outgoing Texas attorney general drops two suits over mailed abortion pills",
+      "summary": "Reuters reported that outgoing Texas Attorney General Ken Paxton dropped two lawsuits against out-of-state providers over mailed abortion pills, ending cases that could have tested shield laws. Attorney General-elect Nathan Johnson has said he would not sue out-of-state providers.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 23
+    },
+    {
+      "id": "2026-11-21-024",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-21",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Ms. Magazine relays secondhand reports on possible Comstock enforcement",
+      "summary": "Ms. Magazine analyzed pressure from anti-abortion leaders on Republicans over medication abortion and relayed secondhand reports that the Justice Department would act on the Comstock Act after the election.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Ms. Magazine",
+          "url": "https://msmagazine.com/2026/11/21/antiabortion-movement-post-midterms-medication-abortion-reproductive-rights/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 24,
+      "held_reason": "Secondhand, unverified claims."
+    },
+    {
+      "id": "2026-11-19-025",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-19",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Sullivan County, Tennessee, hears equal-protection resolution",
+      "summary": "Dozens spoke at the Nov 19 Sullivan County commission meeting on a Prenatal Equal Protection Resolution, based on Foundation to Abolish Abortion model language, urging state leaders to protect preborn children under homicide laws. The Freedom From Religion Foundation condemned it, and the Foundation to Abolish Abortion offered free legal defense if it passed as written.",
+      "jurisdiction": "Tennessee ((Sullivan County))",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life/articles/christians-call-on-tennessee-county-to-support-equally-protecting-preborn-babies"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-and-state"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 25
+    },
+    {
+      "id": "2026-11-19-026",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-19",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Appeals court considers suit calling Minnesota abortion laws “state-sanctioned murder”",
+      "summary": "Reuters reported that an appeals panel considered reviving a suit claiming Minnesota laws permitting abortion at any stage amount to state-sanctioned murder and violate pregnant women's rights.",
+      "jurisdiction": "Minnesota",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 26,
+      "held_reason": "Headline-level only; plaintiffs not verified."
+    },
+    {
+      "id": "2026-11-18-027",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-18",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Michigan appeals court strikes three abortion restrictions under state amendment",
+      "summary": "The Michigan Court of Appeals unanimously held three restrictions that predate the state's voter-approved reproductive-freedom amendment unconstitutional: the 24-hour waiting period, informed-consent forms, and the ban on advanced clinicians performing abortions. Planned Parenthood of Michigan urged the legislature to repeal them in January, and Right to Life of Michigan cautioned lawmakers.",
+      "jurisdiction": "Michigan",
+      "sources": [
+        {
+          "name": "Michigan Public",
+          "url": "https://www.michiganpublic.org/politics-government/2026-11-18/appeals-court-finds-michigan-abortion-restrictions-unconstitutional-under-voter-approved-amendment"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 27
+    },
+    {
+      "id": "2026-11-18-028",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-18",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio legislature passes HB 347 and HB 324 and sends them to Governor DeWine",
+      "summary": "The Ohio legislature passed HB 347, the SHE WINS Act, restoring a 24-hour informed-consent waiting period (Senate 22–9), and HB 324, requiring an in-person exam before prescribing certain drugs including mifepristone (Senate 23–9), and sent them to Governor DeWine. Planned Parenthood Advocates of Ohio and the ACLU of Ohio urged a veto, and the ACLU threatened suit.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "The Columbus Dispatch",
+          "url": "https://www.dispatch.com/story/news/politics/2026/11/18/ohio-abortion-restrictions-pill-24-hour-wait/92815339007/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 28
+    },
+    {
+      "id": "2026-11-17-029",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-17",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Texas Democrats prefile bills to repeal or narrow abortion restrictions",
+      "summary": "Texas Democrats prefiled bills for the 2027 session to repeal or narrow abortion restrictions. The Texan listed five bills.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Dallas Express",
+          "url": "https://dallasexpress.com/state/texas-democrats-file-pro-abortion-bills-targeting-state-bans-restrictions-on-sex-rejecting-procedures-for-minors/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 29
+    },
+    {
+      "id": "2026-11-17-030",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-17",
+      "camp": "cross-camp",
+      "type": "ballot",
+      "title": "Massachusetts veto referendum on 24-week law set for 2028 ballot",
+      "summary": "Massachusetts officials confirmed enough certified signatures to place a veto referendum on the law allowing abortion after 24 weeks on the Nov 7, 2028 ballot. Ballotpedia News called it the first Massachusetts abortion ballot question since 1986.",
+      "jurisdiction": "Massachusetts",
+      "sources": [
+        {
+          "name": "Ballotpedia News",
+          "url": "https://news.ballotpedia.org/2026/11/20/massachusetts-voters-will-decide-a-veto-referendum-on-the-2028-ballot-the-first-ballot-measure-concerning-abortion-policy-in-the-state-since-1986/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 30
+    },
+    {
+      "id": "2026-11-13-031",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-13",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Abolitionists Rising video criticizes Students for Life and incrementalism",
+      "summary": "An Abolitionists Rising YouTube video, “Students for Life are Moving from Pro-Life to Abolition,” argues that abolitionists are not pro-life and criticizes incrementalism. It had 313,800 views by Dec 5.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=wTsbEjzA9YM"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abolition-and-pro-life",
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 31
+    },
+    {
+      "id": "2026-11-07-032",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-07",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Justice Department moves to intervene in Texas suit against Planned Parenthood",
+      "summary": "The Justice Department notified the court that it will intervene in Texas's False Claims Act suit against Planned Parenthood, in which the state seeks about $1.8 billion. The parties jointly proposed an April 2027 trial. Planned Parenthood said it would shut down in Texas if it loses.",
+      "jurisdiction": "Texas; United States (federal)",
+      "sources": [
+        {
+          "name": "Texas Tribune",
+          "url": "https://www.texastribune.org/2026/11/08/texas-planned-parenthood-lawsuit-justice-department/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 32
+    },
+    {
+      "id": "2026-11-06-033",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-06",
+      "camp": "cross-camp",
+      "type": "ballot",
+      "title": "Massachusetts governor keeps 24-week law in effect during referendum process",
+      "summary": "Governor Maura Healey took emergency action to prevent the new law permitting abortion after 24 weeks from being suspended while a veto referendum proceeds.",
+      "jurisdiction": "Massachusetts",
+      "sources": [
+        {
+          "name": "WBUR",
+          "url": "https://www.wbur.org/news/2026/11/06/maura-healey-abortion-law-emergency-referendum"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 33
+    },
+    {
+      "id": "2026-11-05-034",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-05",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Reproductive Freedom for All says voters put a check on abortion restrictions",
+      "summary": "Reproductive Freedom for All said voters “taking back the House and Senate” put a check on attacks on reproductive freedom, as quoted by The Guardian.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/nov/05/abortion-ballot-measures-pass"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 34
+    },
+    {
+      "id": "2026-11-04-035",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-04",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Pro-life groups pledge to defend Hyde Amendment in new Congress",
+      "summary": "National Right to Life, Live Action and Americans United for Life pledged to defend the Hyde and Weldon amendments and oppose the Women's Health Protection Act and the EACH Act in the new Democratic-controlled Congress. They highlighted Idaho as the lone ballot-measure win.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/11/04/pro-life-groups-will-fight-hard-to-stop-democrats-abortion-agenda/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 35
+    },
+    {
+      "id": "2026-11-03-036",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-03",
+      "camp": "pro-choice",
+      "type": "ballot",
+      "title": "Nevada and Virginia voters approve constitutional abortion amendments",
+      "summary": "Voters approved constitutional amendments in Nevada (Question 6, about 64% yes, its second required vote) and Virginia (Question 1, about 63% yes) establishing a constitutional right to abortion or reproductive freedom. The Virginia amendment takes effect Jan 1, 2027.",
+      "jurisdiction": "Nevada; Virginia",
+      "sources": [
+        {
+          "name": "Ballotpedia",
+          "url": "https://ballotpedia.org/Results_for_ballot_measures_related_to_abortion_policy,_2026"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 36
+    },
+    {
+      "id": "2026-11-03-037",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-03",
+      "camp": "pro-choice",
+      "type": "ballot",
+      "title": "Missouri voters reject Amendment 3",
+      "summary": "Missouri Amendment 3, a legislative referral to repeal the 2024 reproductive-freedom amendment, ban most abortion and bar gender-transition procedures for minors, was defeated 55% to 45%.",
+      "jurisdiction": "Missouri",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/nov/05/abortion-ballot-measures-pass"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 37
+    },
+    {
+      "id": "2026-11-03-038",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-03",
+      "camp": "cross-camp",
+      "type": "ballot",
+      "title": "Idaho voters reject Proposition 1",
+      "summary": "Idaho Proposition 1, a citizen initiative establishing a statutory right to abortion before viability, was defeated 56% to 44%, and Idaho's near-total ban remains. Pro-life groups cited Idaho as the one win among 2026 ballot measures.",
+      "jurisdiction": "Idaho",
+      "sources": [
+        {
+          "name": "KFF",
+          "url": "https://www.kff.org/womens-health-policy/the-status-of-abortion-related-state-ballot-initiatives-since-dobbs/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 38
+    },
+    {
+      "id": "2026-11-03-039",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-03",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "SBA Pro-Life America calls midterm results “a disaster for the unborn”",
+      "summary": "SBA Pro-Life America's election-night memo called the results “a disaster for the unborn,” argued that Republicans abandoned their base on abortion, and warned that Republicans must stake out a pro-life position over the next two years.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "SBA Pro-Life America",
+          "url": "https://sbaprolife.org/wp-content/uploads/2026/11/sba-pro-life-america-2026-midterm-election-memo.pdf"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 39
+    },
+    {
+      "id": "2026-11-02-040",
+      "digest_id": "2026-12-07",
+      "date": "2026-11-02",
+      "camp": "pro-life",
+      "type": "campaign",
+      "title": "SBA Pro-Life America reports $80 million voter-contact program",
+      "summary": "SBA Pro-Life America reported an $80 million election-cycle program that contacted 10.5 million voters, with more than 3.7 million door visits, across 7 Senate, 16 House and 5 governor races.",
+      "jurisdiction": "United States (battleground states)",
+      "sources": [
+        {
+          "name": "SBA Pro-Life America",
+          "url": "https://sbaprolife.org/newsroom/press-releases/nations-largest-pro-life-voter-contact-program-reaches-10-5m-midterms-stop-democrat-extremists"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Figures as reported by SBA Pro-Life America.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 40
+    },
+    {
+      "id": "2026-10-30-041",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-30",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Ohio judge strikes abortion provider requirements",
+      "summary": "Bloomberg Law reported that an Ohio state judge struck down abortion provider requirements on Oct 30.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "news.bloomberglaw.com",
+          "url": "https://news.bloomberglaw.com/litigation/ohio-abortion-provider-requirements-struck-down-by-state-judge"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 41,
+      "held_reason": "Headline/snippet only."
+    },
+    {
+      "id": "2026-10-30-042",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-30",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Appeals court pauses ruling on Idaho ban's health exceptions",
+      "summary": "Reuters reported that an appeals court paused a district judge's ruling that Idaho's near-total ban is unconstitutional for lacking health exceptions.",
+      "jurisdiction": "Idaho",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-court-lifts-ruling-requiring-idaho-allow-some-abortions-protect-womens-health-2026-10-30/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 42,
+      "held_reason": "Headline-level only."
+    },
+    {
+      "id": "2026-10-28-043",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-28",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "End Abortion Now announces “End Abortion in West Virginia” meeting",
+      "summary": "End Abortion Now announced an “End Abortion in West Virginia” meeting for pastors and leaders.",
+      "jurisdiction": "West Virginia",
+      "sources": [
+        {
+          "name": "End Abortion Now",
+          "url": "https://endabortionnow.com/press-release/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-response"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 43
+    },
+    {
+      "id": "2026-10-08-044",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-08",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Republican-led states test “public nuisance” theory against abortion pills",
+      "summary": "Reuters reported that three Republican-led states are testing a “public nuisance” legal theory against abortion pills sent by out-of-state providers.",
+      "jurisdiction": "United States (multi-state)",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 44,
+      "held_reason": "Headline only; article not retrieved."
+    },
+    {
+      "id": "2026-10-07-045",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-07",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Pro-life groups call FDA mifepristone review timeline insufficient",
+      "summary": "After the FDA's court-ordered filing said mifepristone study results were due in mid-December 2026 and a report no later than March 2027, pro-life groups called the timeline insufficient. Americans United for Life had demanded real-world data beyond the FDA's adverse-event reporting system.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "The Tablet",
+          "url": "https://thetablet.org/fda-mifepristone-safety-review/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 45
+    },
+    {
+      "id": "2026-10-07-046",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-07",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "FDA sets timeline for court-ordered mifepristone review",
+      "summary": "In a filing in Louisiana v. FDA, the FDA described a study comparing 100,000 mifepristone users with surgical-abortion patients, with results by mid-December 2026 and a report by March 2027. The case and a Texas and Florida suit are paused pending the review. Reproductive Freedom for All called the review a “political stunt.”",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/abortion-drug-safety-review-will-be-completed-by-march-us-fda-says-2026-10-08/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 46
+    },
+    {
+      "id": "2026-10-02-047",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-02",
+      "camp": "pro-life",
+      "type": "rally",
+      "title": "Fifth annual Ohio March for Life held at the Statehouse",
+      "summary": "The fifth annual Ohio March for Life was held at the Ohio Statehouse, with sidewalk counter-protesters, according to a Columbus Dispatch photo caption.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "The Columbus Dispatch",
+          "url": "https://www.dispatch.com/story/news/politics/2026/11/18/ohio-abortion-restrictions-pill-24-hour-wait/92815339007/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 47
+    },
+    {
+      "id": "2026-10-02-048",
+      "digest_id": "2026-12-07",
+      "date": "2026-10-02",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Deseret News profiles the abolitionist movement",
+      "summary": "The Deseret News profiled the rising profile of abolitionists since Dobbs, including Abolitionists Rising street outreach in Boston. Foundation to Abolish Abortion president Bradley Pierce said the group backed 16 bills in 13 states in 2026 with more than 130 legislator sponsors, up from 58 in 2024, that no state has passed an equal-protection law, and that efforts in Louisiana and North Dakota were thwarted by right-to-life groups.",
+      "jurisdiction": "United States; Massachusetts",
+      "sources": [
+        {
+          "name": "Deseret News",
+          "url": "https://www.deseret.com/u-s-world/2026/10/02/abolitionists-rising-abortion-protests-dobbs-decision/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Bill and sponsor counts are self-reported by the Foundation to Abolish Abortion.",
+      "topics": [
+        "equal-protection",
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 48
+    },
+    {
+      "id": "2026-09-30-049",
+      "digest_id": "2026-12-07",
+      "date": "2026-09-30",
+      "camp": "pro-life",
+      "type": "rally",
+      "title": "March for Life announces 2027 theme",
+      "summary": "March for Life announced the 2027 theme “The Truth Is Pro-Life.” The 54th National March for Life is set for Friday, Jan 22, 2027, in Washington, DC.",
+      "jurisdiction": "Washington, DC",
+      "sources": [
+        {
+          "name": "The Tablet",
+          "url": "https://thetablet.org/march-for-life-2027-theme/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 49
+    },
+    {
+      "id": "2026-09-30-050",
+      "digest_id": "2026-12-07",
+      "date": "2026-09-30",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Louisiana, Arkansas and Alabama sue over shield laws and mailed abortion pills",
+      "summary": "The attorneys general of Louisiana, Arkansas and Alabama filed two coordinated suits: Louisiana v. New York, at the Supreme Court, against the shield laws of New York, Massachusetts and California, and Louisiana v. Nouhavandi in federal court in western Louisiana, against about 30 providers, organizations and pharmacies.",
+      "jurisdiction": "Louisiana, Arkansas, Alabama",
+      "sources": [
+        {
+          "name": "Epstein Becker Green",
+          "url": "https://www.ebglaw.com/health-law-advisor/attorneys-general-of-three-states-file-two-sweeping-lawsuits-targeting-telehealth-abortion-providers-and-state-shield-laws"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 50
+    },
+    {
+      "id": "2026-09-30-051",
+      "digest_id": "2026-12-07",
+      "date": "2026-09-30",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "End Abortion Now announces Arkansas meeting on Prenatal Equal Protection Act",
+      "summary": "End Abortion Now announced a meeting to mobilize action on the Arkansas Prenatal Equal Protection Act.",
+      "jurisdiction": "Arkansas",
+      "sources": [
+        {
+          "name": "End Abortion Now",
+          "url": "https://endabortionnow.com/press-release/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-response"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 51
+    },
+    {
+      "id": "2026-09-24-052",
+      "digest_id": "2026-12-07",
+      "date": "2026-09-24",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Students for Life files notice of intent to sue FDA over mifepristone",
+      "summary": "Students for Life of America filed notice of intent to sue the FDA over mifepristone, citing the Endangered Species Act. As of Dec 14 the suit had not been found filed.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/major-pro-life-group-threatens-sue-trump-fda-abortion-pill-alleged-environmental-risks"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 52
+    },
+    {
+      "id": "2026-09-16-053",
+      "digest_id": "2026-12-07",
+      "date": "2026-09-16",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "End Abortion Now announces Mississippi meeting on Prenatal Equal Protection Act",
+      "summary": "End Abortion Now announced a meeting for pastors and leaders on the Mississippi Prenatal Equal Protection Act.",
+      "jurisdiction": "Mississippi",
+      "sources": [
+        {
+          "name": "End Abortion Now",
+          "url": "https://endabortionnow.com/press-release/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-response"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 53
+    },
+    {
+      "id": "2026-08-054",
+      "digest_id": "2026-12-07",
+      "date": "2026-08",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Fifth Circuit ruling lets Texas Medicaid fraud suit against Planned Parenthood resume",
+      "summary": "The U.S. 5th Circuit unanimously ruled that Planned Parenthood's appeal of a 2023 immunity denial was premature, letting Texas's Medicaid fraud suit resume after a pause of about three years.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/justice-department-joins-texas-lawsuit-against-planned-parenthood-2026-11-07/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 54
+    },
+    {
+      "id": "2026-07-16-055",
+      "digest_id": "2026-12-07",
+      "date": "2026-07-16",
+      "camp": "pro-life",
+      "type": "rally",
+      "title": "Live Action and Defund Coalition urge Congress to defund Planned Parenthood",
+      "summary": "Live Action and the Defund Coalition held a joint press conference on Capitol Hill urging Congress to defund Planned Parenthood.",
+      "jurisdiction": "Washington, DC",
+      "sources": [
+        {
+          "name": "Live Action",
+          "url": "https://www.liveaction.org/press"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 55
+    },
+    {
+      "id": "2026-07-056",
+      "digest_id": "2026-12-07",
+      "date": "2026-07",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "One-year federal Medicaid ban on Planned Parenthood expires",
+      "summary": "A one-year federal ban on Medicaid payments to Planned Parenthood, passed in 2025, expired in July 2026. Students for Life Action is urging debarment and no Planned Parenthood funding in budgets.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/texas-planned-parenthood-clinics-face-164315768.html"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 56
+    },
+    {
+      "id": "2026-06-10-057",
+      "digest_id": "2026-12-07",
+      "date": "2026-06-10",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "#WeCount reports abortions remain elevated four years after Dobbs",
+      "summary": "The Society of Family Planning's #WeCount project reported that four years after Dobbs, abortions remain elevated, driven by telehealth and shield-law provision.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Society of Family Planning",
+          "url": "https://societyfp.org/wecount-report-11-dec-2025-data-press-release/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 57
+    },
+    {
+      "id": "2026-04-08-058",
+      "digest_id": "2026-12-07",
+      "date": "2026-04-08",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Foundation to Abolish Abortion reports record sponsor counts in Oklahoma and Idaho",
+      "summary": "The Foundation to Abolish Abortion reported that Oklahoma HB 3038 reached 25 sponsors and the Idaho Prenatal Equal Protection Act reached 29 sponsors, which it called a national record for a single equal-protection bill. It said Idaho Republican leadership consistently opposed the bill.",
+      "jurisdiction": "Oklahoma; Idaho",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life/articles/two-states-see-record-legislator-support-for-equal-protection-as-abolition-movement-grows"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "As reported by the Foundation to Abolish Abortion.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 58
+    },
+    {
+      "id": "2026-04-059",
+      "digest_id": "2026-12-07",
+      "date": "2026-04",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Federal court pauses Louisiana v. FDA pending mifepristone review",
+      "summary": "A federal district court in western Louisiana granted the FDA's request to pause Louisiana v. FDA pending the mifepristone review, according to the Center for Reproductive Rights.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights",
+          "url": "https://reproductiverights.org/resources/threats-to-abortion-pill-access-united-states/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 59
+    },
+    {
+      "id": "2026-03-24-060",
+      "digest_id": "2026-12-07",
+      "date": "2026-03-24",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Guttmacher reports 1.13 million abortions in 2025",
+      "summary": "The Guttmacher Institute's full-year 2025 data counted 1.13 million abortions in the formal health system in 2025, still above the pre-Dobbs level, with out-of-state travel down and telehealth to ban states up.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Guttmacher Institute",
+          "url": "https://www.guttmacher.org/node/300867/printable/print"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Figures as reported by the Guttmacher Institute.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 60
+    },
+    {
+      "id": "2026-01-30-061",
+      "digest_id": "2026-12-07",
+      "date": "2026-01-30",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "South Dakota HB 1212 equal-protection bill filed",
+      "summary": "South Dakota HB 1212, an equal-protection bill, was filed on Jan 30, 2026. The Foundation to Abolish Abortion later reported that it narrowly failed amid pro-life opposition.",
+      "jurisdiction": "South Dakota",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 61
+    },
+    {
+      "id": "2026-01-22-062",
+      "digest_id": "2026-12-07",
+      "date": "2026-01-22",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "U.S. House passes Pregnant Students' Rights Act",
+      "summary": "The U.S. House passed the Pregnant Students' Rights Act (H.R. 6359; Senate companion S. 3627) on Jan 22, 2026. Students for Life Action says it dies if the Senate does not act before Jan 3, 2027.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Students for Life Action",
+          "url": "https://www.studentsforlifeaction.org/roadmap/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 62
+    },
+    {
+      "id": "2026-01-19-063",
+      "digest_id": "2026-12-07",
+      "date": "2026-01-19",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "South Carolina S. 783 filed, first equal-protection bill in the state Senate",
+      "summary": "South Carolina S. 783 was filed, the first equal-protection bill in the South Carolina Senate. A House bill was heard for the first time that week.",
+      "jurisdiction": "South Carolina",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life/articles"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 63
+    },
+    {
+      "id": "2025-06-18-064",
+      "digest_id": "2026-12-07",
+      "date": "2025-06-18",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Ohio HB 370, the Ohio Prenatal Equal Protection Act, introduced",
+      "summary": "Ohio HB 370, the Ohio Prenatal Equal Protection Act, was introduced on June 18, 2025.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "BillTrack50",
+          "url": "https://www.billtrack50.com/billdetail/1899546"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 64
+    },
+    {
+      "id": "2025-01-14-065",
+      "digest_id": "2026-12-07",
+      "date": "2025-01-14",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "South Carolina H 3537, the Prenatal Equal Protection Act, introduced",
+      "summary": "South Carolina H 3537, the Prenatal Equal Protection Act, was introduced and referred to House Judiciary, with no further action as of mid-2026. According to LegalClarity (July 2, 2026), none of the abortion-as-homicide bills in more than 15 states had been signed into law as of mid-2026.",
+      "jurisdiction": "South Carolina",
+      "sources": [
+        {
+          "name": "LegalClarity",
+          "url": "https://legalclarity.org/death-penalty-for-abortion-the-bills-and-where-they-stand/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 65
+    },
+    {
+      "id": "2024-11-066",
+      "digest_id": "2026-12-07",
+      "date": "2024-11",
+      "camp": "cross-camp",
+      "type": "ballot",
+      "title": "2024: voters in 10 states decide abortion ballot measures",
+      "summary": "According to KFF, protective measures passed in 7 states in 2024 (Arizona, Colorado, Maryland, Missouri, Montana, Nevada, New York) and failed in 3 (Florida, Nebraska, South Dakota). Nebraska also passed a measure banning abortion after the first trimester. The 11 statewide measures in 2024 were a single-year record.",
+      "jurisdiction": "AZ; CO; MD; MO; MT; NV; NY; FL; NE; SD",
+      "sources": [
+        {
+          "name": "KFF",
+          "url": "https://www.kff.org/womens-health-policy/the-status-of-abortion-related-state-ballot-initiatives-since-dobbs/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 66
+    },
+    {
+      "id": "2024-02-06-067",
+      "digest_id": "2026-12-07",
+      "date": "2024-02-06",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Northland Family Planning v. Michigan filed",
+      "summary": "Northland Family Planning Centers v. Michigan was filed, the case that led to the November 2026 Court of Appeals ruling.",
+      "jurisdiction": "Michigan",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights",
+          "url": "https://reproductiverights.org/cases/eliminating-remaining-barriers-abortion-access-michigan/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 67
+    },
+    {
+      "id": "2022-2023-068",
+      "digest_id": "2026-12-07",
+      "date": "2022-2023",
+      "camp": "cross-camp",
+      "type": "ballot",
+      "title": "2022–2023: abortion ballot measures in several states",
+      "summary": "According to KFF, in 2022–2023 voters in California, Michigan, Ohio and Vermont passed measures protecting abortion rights, while measures to curtail abortion failed in Kentucky, Montana and Kansas.",
+      "jurisdiction": "CA; MI; OH; VT; KY; MT",
+      "sources": [
+        {
+          "name": "KFF",
+          "url": "https://www.kff.org/womens-health-policy/the-status-of-abortion-related-state-ballot-initiatives-since-dobbs/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 68
+    },
+    {
+      "id": "2026-12-08-069",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-08",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Ohio HB 370, the Prenatal Equal Protection Act, has its first hearing",
+      "summary": "The Ohio House Judiciary Committee held the first hearing on HB 370, the Ohio Prenatal Equal Protection Act, on Dec 8. Sponsors testified and no vote was taken. LifeNews reported that the committee chair had one week to schedule a second hearing.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Ohio House of Representatives",
+          "url": "https://ohiohouse.gov/committees/judiciary/meetings/cmte_h_judiciary_1_2026-12-08-0915_1584"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 69
+    },
+    {
+      "id": "2026-12-08-070",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-08",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Abolition groups welcome first hearing on Ohio HB 370",
+      "summary": "Abolition groups welcomed the first hearing on HB 370. LifeNews quoted End Abortion Ohio: “Today we rejoice that Ohio's first ever bill of abolition had its first hearing.”",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/08/ohio-committee-holds-hearing-on-legislation-to-abolish-abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 70
+    },
+    {
+      "id": "2026-12-01-071",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-01",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio HB 324 and HB 347 sent to Governor DeWine",
+      "summary": "HB 324 and HB 347 were sent to Governor DeWine on Dec 1. As of Dec 9 no signature or veto had been reported.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Ohio Senate",
+          "url": "https://williams.ohiosenate.gov/legislation/136/hb347/status"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 71
+    },
+    {
+      "id": "2026-12-02-072",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-02",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio House concurs in Senate changes to HB 485, the Baby Olivia Act",
+      "summary": "The Ohio House concurred in Senate amendments to HB 485, the Baby Olivia Act, on Dec 2, and the bill was sent to Governor DeWine on Dec 3.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Ohio Senate",
+          "url": "https://ohiosenate.gov/legislation/136/hb485/status"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 72
+    },
+    {
+      "id": "2026-12-07-073",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-07",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Sullivan County sets Dec 17 vote on Prenatal Equal Protection Resolution",
+      "summary": "Sullivan County Resolution 2026-11-37, the Prenatal Equal Protection Resolution, was scheduled for discussion at the Dec 10 work session and a vote at the Dec 17, 6:00 PM voting meeting.",
+      "jurisdiction": "Tennessee ((Sullivan County))",
+      "sources": [
+        {
+          "name": "Tennessee Conservative",
+          "url": "https://tennesseeconservativenews.com/abortion-resolution-drawing-national-attention-to-sullivan-county-tennessee/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 73
+    },
+    {
+      "id": "2026-12-07-074",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-07",
+      "camp": "pro-choice",
+      "type": "ballot",
+      "title": "Virginia certifies results, including reproductive freedom amendment",
+      "summary": "The Virginia State Board of Elections certified the 2026 results on Dec 7, including the reproductive freedom amendment. A Tazewell County lawsuit seeking to invalidate it continues ahead of the Jan 1, 2027 effective date.",
+      "jurisdiction": "Virginia",
+      "sources": [
+        {
+          "name": "WHRO Public Media",
+          "url": "https://www.whro.org/2026-12-07/virginias-abortion-access-same-sex-marriage-amendments-turn-on-legality-of-retroactive-lawmaking"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 74
+    },
+    {
+      "id": "2026-12-08-075",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-08",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Representative Pressley introduces federal abortion-rights bill",
+      "summary": "Representative Ayanna Pressley introduced a federal abortion-rights bill that would require federally funded entities to provide or refer for abortions and provide $350 million a year for abortion-support organizations. She says she will reintroduce it in the 120th Congress in January.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/08/democrats-detail-sweeping-abortion-rights-bill-planned-for-new-congress/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 75
+    },
+    {
+      "id": "2026-11-09-076",
+      "digest_id": "2026-12-14",
+      "date": "2026-11-09",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Texas HB 126 prefiled to repeal the state abortion ban",
+      "summary": "Texas HB 126 was prefiled for the 90th Legislature, which convenes Jan 12, 2027. It would repeal the state abortion ban and the ban on gender-affirming care for minors.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Dallas Watch News",
+          "url": "https://dallas.twanews.com/story/texas-hb-126-donna-howard-repeal-abortion-ban-trans-youth-care-sb-14"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 76
+    },
+    {
+      "id": "2026-11-14-077",
+      "digest_id": "2026-12-14",
+      "date": "2026-11-14",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Texas HB 575 equal-protection bill prefiled for 2027",
+      "summary": "Texas HB 575, an equal-protection bill, was prefiled for the 2027 session. The Foundation to Abolish Abortion says it would apply homicide laws to preborn children, including to women who obtain abortions.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life/articles/equal-protection-bill-prefiled-in-texas-2027"
+        }
+      ],
+      "verification": "verified",
+      "attribution": "Description of the bill as given by the Foundation to Abolish Abortion.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 77
+    },
+    {
+      "id": "2026-12-01-078",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-01",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Missouri SB 4, the Missouri Prenatal Equal Protection Act, prefiled",
+      "summary": "Missouri SB 4, the Missouri Prenatal Equal Protection Act, was prefiled for the 2027 session on Dec 1.",
+      "jurisdiction": "Missouri",
+      "sources": [
+        {
+          "name": "Missouri Senate",
+          "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?billid=247&year=2027"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 78
+    },
+    {
+      "id": "2026-12-07-079",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-07",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Pennsylvania senators circulate memos for Reproductive Freedom Act and shield laws",
+      "summary": "Pennsylvania senators circulated co-sponsorship memos on Dec 4 and Dec 7 for the Reproductive Freedom Act, which would repeal Pennsylvania's Abortion Control Act, and a shield-law package for the 2027–28 session.",
+      "jurisdiction": "Pennsylvania",
+      "sources": [
+        {
+          "name": "Times Observer",
+          "url": "https://www.timesobserver.com/news/local-news/2026/12/senators-push-again-for-abortion-control-act-repeal/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 79
+    },
+    {
+      "id": "2026-12-11-080",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-11",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio Governor DeWine signs HB 324 and HB 347",
+      "summary": "Governor DeWine signed HB 324, the Patient Protection Act, requiring in-person appointments before prescribing certain FDA-regulated drugs including mifepristone, and HB 347, the SHE WINS Act, restoring a 24-hour informed-consent waiting period, on Dec 11. Both are incremental regulations rather than equal protection.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Office of the Governor of Ohio",
+          "url": "https://governor.ohio.gov/media/news-and-media/governor-dewine-signs-bills-into-law-issues-veto-12-11-2026"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "abortion-pill"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 80
+    },
+    {
+      "id": "2026-12-11-081",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-11",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "ACLU of Ohio says it will challenge the newly signed Ohio laws",
+      "summary": "After the governor signed HB 324 and HB 347, the ACLU of Ohio's legal director, Freda Levenson, called both “patently unconstitutional under the Ohio Constitution” and said they will be challenged. The same report said there had been no governor action yet on HB 485, the Baby Olivia Act.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Statehouse News Bureau",
+          "url": "https://www.statenews.org/government-politics/2026-12-14/advocates-for-gun-rights-abortion-rights-blast-dewines-decisions-on"
+        }
+      ],
+      "verification": "verified",
+      "attribution": "Quotation attributed to the ACLU of Ohio.",
+      "topics": [
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 81
+    },
+    {
+      "id": "2026-12-08-082",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-08",
+      "camp": "abolition",
+      "type": "rally",
+      "title": "Foundation to Abolish Abortion reports rally at Ohio HB 370 hearing",
+      "summary": "The Foundation to Abolish Abortion reported that “dozens” of Christians rallied at the Ohio Statehouse during the Dec 8 hearing on HB 370.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion",
+          "url": "https://faa.life/articles/christians-rally-at-first-ever-equal-protection-bill-hearing-in-ohio"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Turnout as reported by the Foundation to Abolish Abortion.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 82
+    },
+    {
+      "id": "2026-12-10-083",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "cross-camp",
+      "type": "legislation",
+      "title": "Ohio HB 370 sponsors aim to bring personhood question to the Supreme Court",
+      "summary": "Ohio Capital Journal reported that the sponsors of HB 370 said the bill aims to put the question of personhood for the unborn under the 14th Amendment before the U.S. Supreme Court. The outlet assessed passage as unlikely because the bill must pass before the General Assembly ends in December.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Ohio Capital Journal",
+          "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 83
+    },
+    {
+      "id": "2026-12-09-084",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-09",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Ohio: pro-life lawmaker quoted criticizing bills like HB 370",
+      "summary": "End Abortion Ohio posted a quote from Representative Josh Williams, a co-sponsor of HB 347, saying legislation like HB 370 “makes it very hard for people who are pro-life to get legislation done” because it “goes directly against what the Supreme Court has said.” End Abortion Ohio presents this as pro-life opposition to abolition.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "EndAbortionOH on X",
+          "url": "https://x.com/EndAbortionOH/status/2130709064766169352"
+        }
+      ],
+      "verification": "verified",
+      "attribution": "Quotation relayed by End Abortion Ohio.",
+      "topics": [
+        "abolition-and-pro-life",
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 84
+    },
+    {
+      "id": "2026-12-10-085",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "South Carolina H 3081, the Prenatal Equal Protection Act, prefiled for 2027–28",
+      "summary": "South Carolina H 3081, the South Carolina Prenatal Equal Protection Act, was prefiled for the 2027–28 session with 7 sponsors and referred to House Judiciary. It would apply homicide, assault and wrongful-death laws to unborn children from fertilization. The Foundation to Abolish Abortion publicized it on Dec 14.",
+      "jurisdiction": "South Carolina",
+      "sources": [
+        {
+          "name": "South Carolina Legislature",
+          "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3081"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 85
+    },
+    {
+      "id": "2026-12-10-086",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "South Carolina H 3091, the Anti-Chemical Abortion Pill Trafficking Act, prefiled",
+      "summary": "South Carolina H 3091, the Anti-Chemical Abortion Pill Trafficking Act, was prefiled. It would prohibit mailing abortion drugs to South Carolina addresses, with penalties and a private cause of action. It was referred to House Judiciary.",
+      "jurisdiction": "South Carolina",
+      "sources": [
+        {
+          "name": "South Carolina Legislature",
+          "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3091"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 86
+    },
+    {
+      "id": "2026-12-10-087",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Sullivan County continues debate on equal-protection resolution ahead of Dec 17 vote",
+      "summary": "The Sullivan County Commission continued debate at its Dec 10 work session on the Prenatal Equal Protection Resolution. Opponents cited church-state concerns and the scope of county government. A vote is expected at the Dec 17 meeting.",
+      "jurisdiction": "Tennessee ((Sullivan County))",
+      "sources": [
+        {
+          "name": "Herald Courier",
+          "url": "https://heraldcourier.com/news/local/government-politics/article_782467c7-7206-4183-8fe8-5e92c502e10f.html"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-and-state"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 87
+    },
+    {
+      "id": "2026-12-09-088",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-09",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Tennessee radio report cites SPLC “extremist” label for abolitionist groups",
+      "summary": "SuperTalk 92.9 reported that the Sullivan County resolution text drew on Foundation to Abolish Abortion publications and cited the Southern Poverty Law Center's labeling of the Foundation to Abolish Abortion, Abolitionists Rising, End Abortion Now and Operation Save America as extremist groups. The Foundation to Abolish Abortion criticized the coverage on X the same day.",
+      "jurisdiction": "Tennessee ((Sullivan County))",
+      "sources": [
+        {
+          "name": "SuperTalk 92.9",
+          "url": "https://www.supertalk929.com/2026/12/09/words-for-proposed-prenatal-equal-protection-resolution-in-sullivan-penned-by-group-labeled-by-splc/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": "The “extremist” label is the Southern Poverty Law Center’s, as reported by SuperTalk 92.9.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 88
+    },
+    {
+      "id": "2026-12-21-089",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-21",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Knox County, Tennessee, lists equal-protection resolution for Dec 21 vote",
+      "summary": "A resolution urging Tennessee to “establish equal protection of the Laws for preborn children and abolish abortion” is on the Knox County Commission agenda, with a vote listed for Monday, Dec 21, according to The Public Seat, citing the official agenda.",
+      "jurisdiction": "Tennessee ((Knox County))",
+      "sources": [
+        {
+          "name": "The Public Seat",
+          "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 89
+    },
+    {
+      "id": "2026-12-10-090",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "pro-choice",
+      "type": "campaign",
+      "title": "Planned Parenthood sets its agenda for 2028 and the new Congress",
+      "summary": "Semafor reported that Planned Parenthood will push 2028 Democratic candidates beyond restoring Roe, saying “Roe was the floor,” and urge the new Congress to eliminate the Hyde Amendment even if it requires ending the filibuster.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/planned-parenthood-prepares-to-push-2028-democrats"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 90
+    },
+    {
+      "id": "2026-12-07-091",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-07",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Center for Reproductive Rights releases 2026 state policy report",
+      "summary": "The Center for Reproductive Rights released “The State of Reproductive Freedom: 2026 Policy Trends and Pathways to Progress,” noting that 3 of 4 reproductive-rights ballot measures succeeded.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights",
+          "url": "https://reproductiverights.org/news/state-report-december-2026/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 91
+    },
+    {
+      "id": "2026-12-08-092",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-08",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Abortion Care Network reports independent clinic closures",
+      "summary": "Abortion Care Network's “Communities Need Clinics” report says at least 27 independent abortion clinics closed in 2026, and 127 since Dobbs, 20 of them in states with abortion-friendly laws.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/08/27-independent-clinics-shuttered-in-2026-most-in-states-with-abortion-rights/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Figures as reported by Abortion Care Network.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 92
+    },
+    {
+      "id": "2026-12-09-093",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-09",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Texas HB 1431 / SB 231 prefiled to add a sexual-assault exception",
+      "summary": "HB 1431 and its companion SB 231 were prefiled to add a sexual-assault exception to Texas's abortion ban without a police-report requirement, according to a third-party tracker summarizing the official text.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "Texas Bill Tracker",
+          "url": "https://texasbilltracker.org/bill/2027/HB1431"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 93
+    },
+    {
+      "id": "2026-12-07-094",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-07",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "Arizona appeals court turns down, for now, groups' bid to defend older abortion laws",
+      "summary": "The Arizona Court of Appeals rejected, for now, a bid by Arizona Right to Life, the Center for Arizona Policy and Choices Pregnancy Center to intervene to defend abortion laws that predate Proposition 139. The panel will revisit the question after the new Legislature states whether it will defend the laws.",
+      "jurisdiction": "Arizona",
+      "sources": [
+        {
+          "name": "Arizona Capitol Times",
+          "url": "https://azcapitoltimes.com/news/2026/12/08/arizona-court-rejects-anti-abortion-groups-defense-bid/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 94
+    },
+    {
+      "id": "2026-12-11-095",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-11",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "States line up on both sides of South Dakota abortion-pill advertising appeal",
+      "summary": "In South Dakota's appeal of the ruling blocking its ban on abortion-pill advertising, 18 states filed in support of South Dakota and 20 states filed in support of the plaintiffs, Mayday Health and a named individual plaintiff.",
+      "jurisdiction": "South Dakota",
+      "sources": [
+        {
+          "name": "South Dakota Searchlight",
+          "url": "https://southdakotasearchlight.com/2026/12/11/38-states-take-sides-in-south-dakota-lawsuit-over-medication-abortion-advertising/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 95,
+      "review_note": "Named individual plaintiff omitted."
+    },
+    {
+      "id": "2026-12-10-096",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Louisiana, Alabama and Arkansas file reply in Supreme Court shield-law case",
+      "summary": "The plaintiff states filed their reply supporting the motion for leave to file a bill of complaint in Louisiana v. New York (No. 22O165) on shield laws on Dec 10. The Court had not acted as of Dec 14.",
+      "jurisdiction": "U.S. Supreme Court",
+      "sources": [
+        {
+          "name": "U.S. Supreme Court",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/22o165.html"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 96
+    },
+    {
+      "id": "2026-12-10-097",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-10",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Charlotte Lozier Institute study on medication abortion at Planned Parenthood",
+      "summary": "A Charlotte Lozier Institute study of claims data in 12 states reports that Planned Parenthood was 2.5 times more likely than independent facilities to provide medication abortion.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/10/study-confirms-planned-parenthood-responsible-for-skyrocketing-abortions/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Finding as characterized by the Charlotte Lozier Institute; not independently verified.",
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 97
+    },
+    {
+      "id": "2026-12-12-098",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-12",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Bermuda's House of Assembly passes bill decriminalizing abortion",
+      "summary": "Bermuda's House of Assembly passed the Criminal Code (Medical Termination of Pregnancy) Amendment Act 2026, decriminalizing abortion and modifying the approval requirement of the Therapeutic Abortion Committee.",
+      "jurisdiction": "Bermuda (international)",
+      "sources": [
+        {
+          "name": "Royal Gazette",
+          "url": "https://www.royalgazette.com/health/news/article/20261212/move-on-abortion-law-a-rights-based-approach-mps-hear/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 98
+    },
+    {
+      "id": "2026-12-11-099",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-11",
+      "camp": "pro-life",
+      "type": "campaign",
+      "title": "SBA Pro-Life America calls for “a national minimum standard on abortion”",
+      "summary": "SBA Pro-Life America posts on X called for “a national minimum standard on abortion” and said protecting unborn children “cannot be left to the states alone.”",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "SBA Pro-Life America on X",
+          "url": "https://x.com/sbaprolife/status/2131515862934835595"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 99
+    },
+    {
+      "id": "2026-12-11-100",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-11",
+      "camp": "abolition",
+      "type": "campaign",
+      "title": "Abolitionists Rising short videos draw heavy engagement",
+      "summary": "Abolitionists Rising short-video posts drew heavy engagement, including a Dec 11 post with about 50,000 likes and a Dec 12 video from the University of Colorado campus.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Abolitionists Rising on X",
+          "url": "https://x.com/AbolitionRising/status/2131499903558012988"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 100
+    },
+    {
+      "id": "2026-12-01-101",
+      "digest_id": "2026-12-14",
+      "date": "2026-12-01",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Wisconsin governor orders investigation of a Milwaukee crisis pregnancy center",
+      "summary": "Governor Tony Evers ordered state agencies to investigate a Milwaukee crisis pregnancy center accused of missing a client's ectopic pregnancy. The Center for Reproductive Rights, which represents the client, promoted the investigation.",
+      "jurisdiction": "Wisconsin",
+      "sources": [
+        {
+          "name": "Wisconsin Examiner",
+          "url": "https://wisconsinexaminer.com/2026/12/01/evers-orders-agencies-to-investigate-crisis-pregnancy-center-that-allegedly-missed-ectopic-pregnancy/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 101,
+      "review_note": "Private client's name in the monitor's log omitted."
+    }
+  ],
+  "tracker": [
+    {
+      "id": "oh-hb370",
+      "bill": "OH HB 370",
+      "name": "Ohio Prenatal Equal Protection Act",
+      "jurisdiction": "Ohio",
+      "alignment": "abolition",
+      "stage": "committee",
+      "status": "First hearing 2026-12-08 in House Judiciary; no second hearing found as of 2026-12-14; must pass by end of December (Ohio Capital Journal)",
+      "last_action_date": "2026-12-08",
+      "source": {
+        "name": "Ohio Capital Journal",
+        "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "oh-hb347",
+      "bill": "OH HB 347",
+      "name": "SHE WINS Act (24-hour informed consent)",
+      "jurisdiction": "Ohio",
+      "alignment": "pro-life",
+      "stage": "signed",
+      "status": "Signed by Gov. DeWine 2026-12-11; ACLU of Ohio says it will sue",
+      "last_action_date": "2026-12-11",
+      "source": {
+        "name": "Office of the Governor of Ohio",
+        "url": "https://governor.ohio.gov/media/news-and-media/governor-dewine-signs-bills-into-law-issues-veto-12-11-2026"
+      },
+      "topics": []
+    },
+    {
+      "id": "oh-hb324",
+      "bill": "OH HB 324",
+      "name": "Patient Protection Act (in-person exam for REMS drugs)",
+      "jurisdiction": "Ohio",
+      "alignment": "pro-life",
+      "stage": "signed",
+      "status": "Signed by Gov. DeWine 2026-12-11; ACLU of Ohio says it will sue",
+      "last_action_date": "2026-12-11",
+      "source": {
+        "name": "Office of the Governor of Ohio",
+        "url": "https://governor.ohio.gov/media/news-and-media/governor-dewine-signs-bills-into-law-issues-veto-12-11-2026"
+      },
+      "topics": []
+    },
+    {
+      "id": "oh-hb485",
+      "bill": "OH HB 485",
+      "name": "Baby Olivia Act",
+      "jurisdiction": "Ohio",
+      "alignment": "pro-life",
+      "stage": "awaiting governor",
+      "status": "Sent to Gov. DeWine 2026-12-03; no action reported as of 2026-12-14 (Statehouse News Bureau)",
+      "last_action_date": "2026-12-03",
+      "source": {
+        "name": "Statehouse News Bureau",
+        "url": "https://www.statenews.org/government-politics/2026-12-14/advocates-for-gun-rights-abortion-rights-blast-dewines-decisions-on"
+      },
+      "topics": []
+    },
+    {
+      "id": "sc-h3537",
+      "bill": "SC H 3537",
+      "name": "Prenatal Equal Protection Act",
+      "jurisdiction": "South Carolina",
+      "alignment": "abolition",
+      "stage": "in committee",
+      "status": "Introduced 2025-01-14; in House Judiciary; no action as of mid-2026",
+      "last_action_date": "2025-01-14",
+      "source": {
+        "name": "LegalClarity",
+        "url": "https://legalclarity.org/death-penalty-for-abortion-the-bills-and-where-they-stand/"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "sc-s783",
+      "bill": "SC S. 783",
+      "name": "Equal-protection bill",
+      "jurisdiction": "South Carolina",
+      "alignment": "abolition",
+      "stage": "filed",
+      "status": "Filed Jan 2026; first equal-protection bill in SC Senate; no enactment found",
+      "last_action_date": "2026-01-19",
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life/articles"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "sc-h5114",
+      "bill": "SC H 5114",
+      "name": "Human Personhood at Conception Act",
+      "jurisdiction": "South Carolina",
+      "alignment": "abolition",
+      "stage": "in committee",
+      "status": "Referred to House Judiciary 2026-02-05",
+      "last_action_date": "2026-02-05",
+      "source": {
+        "name": "Pregnancy Justice",
+        "url": "https://www.pregnancyjusticeus.org/wp-content/uploads/2026/08/2025-2026-Legislative-Recap.pdf"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "tn-hb570",
+      "bill": "TN HB 570",
+      "name": "Equal-protection bill (first filed in Tennessee)",
+      "jurisdiction": "Tennessee",
+      "alignment": "abolition",
+      "stage": "failed",
+      "status": "Died in House Population Health Subcommittee (no motion made).",
+      "last_action_date": null,
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life/articles"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "sd-hb1212",
+      "bill": "SD HB 1212",
+      "name": "Equal-protection bill",
+      "jurisdiction": "South Dakota",
+      "alignment": "abolition",
+      "stage": "failed",
+      "status": "Filed Jan 30, 2026; reported narrowly failed.",
+      "last_action_date": "2026-01-30",
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "ok-hb3038",
+      "bill": "OK HB 3038",
+      "name": "Equal-protection bill (25 sponsors)",
+      "jurisdiction": "Oklahoma",
+      "alignment": "abolition",
+      "stage": "introduced",
+      "status": "2026 session; no enactment found; sponsor Rep. Gabe Woolley",
+      "last_action_date": "2026-04-08",
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life/articles/two-states-see-record-legislator-support-for-equal-protection-as-abolition-movement-grows"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "id-pep",
+      "bill": "ID Prenatal Equal Protection Act",
+      "name": "Equal-protection bill (29 sponsors; bill number not retrieved)",
+      "jurisdiction": "Idaho",
+      "alignment": "abolition",
+      "stage": "introduced",
+      "status": "2026 session; no enactment found; GOP leadership opposed per FAA",
+      "last_action_date": "2026-04-08",
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life/articles/two-states-see-record-legislator-support-for-equal-protection-as-abolition-movement-grows"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "multi-2026-homicide",
+      "bill": "IA HF 2316, IL SB 3572, KY HB 714, KY HB 784, OK SB 456",
+      "name": "Other 2026 abortion-as-homicide bills",
+      "jurisdiction": "Iowa; Illinois; Kentucky; Oklahoma",
+      "alignment": "abolition",
+      "stage": "introduced",
+      "status": "Introduced; none signed as of mid-2026, per LegalClarity and Pregnancy Justice.",
+      "last_action_date": "2026-08",
+      "source": {
+        "name": "Pregnancy Justice",
+        "url": "https://www.pregnancyjusticeus.org/wp-content/uploads/2026/08/2025-2026-Legislative-Recap.pdf"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "ms-ar-pep",
+      "bill": "MS / AR Prenatal Equal Protection Acts",
+      "name": "State advocacy meetings, September 2026 (bill numbers and status not retrieved)",
+      "jurisdiction": "Mississippi; Arkansas",
+      "alignment": "abolition",
+      "stage": "advocacy",
+      "status": "Advocacy meetings announced by End Abortion Now; bill numbers/status not retrieved",
+      "last_action_date": "2026-09-30",
+      "source": {
+        "name": "End Abortion Now",
+        "url": "https://endabortionnow.com/press-release/"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "us-lca",
+      "bill": "H.R. 722 / S. 3667",
+      "name": "Life at Conception Act",
+      "jurisdiction": "United States (federal)",
+      "alignment": "pro-life",
+      "stage": "introduced",
+      "status": "119th Congress; Congress ends Jan 3, 2027; SFL to push reintroduction in 120th",
+      "last_action_date": "2026-12-07",
+      "source": {
+        "name": "Students for Life Action",
+        "url": "https://www.studentsforlifeaction.org/roadmap/"
+      },
+      "topics": []
+    },
+    {
+      "id": "us-psra",
+      "bill": "H.R. 6359 / S. 3627",
+      "name": "Pregnant Students' Rights Act",
+      "jurisdiction": "United States (federal)",
+      "alignment": "pro-life",
+      "stage": "passed House",
+      "status": "Passed House 2026-01-22; Senate action needed before Jan 3, 2027",
+      "last_action_date": "2026-01-22",
+      "source": {
+        "name": "Students for Life Action",
+        "url": "https://www.studentsforlifeaction.org/roadmap/"
+      },
+      "topics": []
+    },
+    {
+      "id": "us-whpa",
+      "bill": "Women's Health Protection Act",
+      "name": "Reintroduction expected in the 120th Congress",
+      "jurisdiction": "United States (federal)",
+      "alignment": "pro-choice",
+      "stage": "expected",
+      "status": "Expected reintroduction in 120th Congress; likely to fail without 60 Senate votes",
+      "last_action_date": "2026-11-29",
+      "source": {
+        "name": "The Washington Post",
+        "url": "https://washingtonpost.com/politics/2026/11/29/democratic-wave-will-likely-change-abortion-laws-several-states/"
+      },
+      "topics": []
+    },
+    {
+      "id": "us-each",
+      "bill": "EACH Act",
+      "name": "Reintroduction expected",
+      "jurisdiction": "United States (federal)",
+      "alignment": "pro-choice",
+      "stage": "expected",
+      "status": "Described by pro-life groups as expanding taxpayer abortion funding; no status verified",
+      "last_action_date": "2026-11-04",
+      "source": {
+        "name": "LifeNews",
+        "url": "https://www.lifenews.com/2026/11/04/pro-life-groups-will-fight-hard-to-stop-democrats-abortion-agenda/"
+      },
+      "topics": []
+    },
+    {
+      "id": "va-q1",
+      "bill": "Virginia Question 1",
+      "name": "Constitutional reproductive freedom amendment",
+      "jurisdiction": "Virginia",
+      "alignment": "pro-choice",
+      "stage": "approved by voters",
+      "status": "Approved 2026-11-03 (62.87%); certification Dec 7; effective Jan 1, 2027; Tazewell County challenge continues",
+      "last_action_date": "2026-12-04",
+      "source": {
+        "name": "Patch",
+        "url": "https://patch.com/virginia/across-va/va-abortion-rights-amendment-can-move-forward-after-judges-ruling"
+      },
+      "topics": []
+    },
+    {
+      "id": "nv-q6",
+      "bill": "Nevada Question 6",
+      "name": "Constitutional right to abortion",
+      "jurisdiction": "Nevada",
+      "alignment": "pro-choice",
+      "stage": "approved by voters",
+      "status": "Approved 2026-11-03 (second required vote); expected to take effect on certification (late Nov per PPAF)",
+      "last_action_date": "2026-11-03",
+      "source": {
+        "name": "Planned Parenthood Action Fund",
+        "url": "https://www.plannedparenthoodaction.org/pressroom/memo-what-the-election-results-mean-2026"
+      },
+      "topics": []
+    },
+    {
+      "id": "mo-a3",
+      "bill": "Missouri Amendment 3",
+      "name": "Repeal of 2024 amendment, with abortion ban",
+      "jurisdiction": "Missouri",
+      "alignment": "pro-life",
+      "stage": "defeated",
+      "status": "Defeated 2026-11-03 (55% no)",
+      "last_action_date": "2026-11-03",
+      "source": {
+        "name": "Ballotpedia",
+        "url": "https://ballotpedia.org/Results_for_ballot_measures_related_to_abortion_policy,_2026"
+      },
+      "topics": []
+    },
+    {
+      "id": "id-p1",
+      "bill": "Idaho Proposition 1",
+      "name": "Statutory right to abortion",
+      "jurisdiction": "Idaho",
+      "alignment": "pro-choice",
+      "stage": "defeated",
+      "status": "Defeated 2026-11-03 (56% no)",
+      "last_action_date": "2026-11-03",
+      "source": {
+        "name": "Ballotpedia",
+        "url": "https://ballotpedia.org/Results_for_ballot_measures_related_to_abortion_policy,_2026"
+      },
+      "topics": []
+    },
+    {
+      "id": "ma-ref",
+      "bill": "Massachusetts veto referendum",
+      "name": "Referendum on the law allowing abortion after 24 weeks",
+      "jurisdiction": "Massachusetts",
+      "alignment": "pro-life",
+      "stage": "on 2028 ballot",
+      "status": "On Nov 7, 2028 ballot; signatures certified 2026-11-17",
+      "last_action_date": "2026-11-17",
+      "source": {
+        "name": "Ballotpedia News",
+        "url": "https://news.ballotpedia.org/2026/11/20/massachusetts-voters-will-decide-a-veto-referendum-on-the-2028-ballot-the-first-ballot-measure-concerning-abortion-policy-in-the-state-since-1986/"
+      },
+      "topics": []
+    },
+    {
+      "id": "pl-veto",
+      "bill": "Poland",
+      "name": "Two bills liberalizing abortion",
+      "jurisdiction": "Poland",
+      "alignment": "pro-choice",
+      "stage": "vetoed",
+      "status": "Vetoed by President Nawrocki 2026-11-30",
+      "last_action_date": "2026-11-30",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/"
+      },
+      "topics": []
+    },
+    {
+      "id": "tn-sullivan-res",
+      "bill": "Sullivan County Res. 2026-11-37",
+      "name": "Prenatal Equal Protection Resolution",
+      "jurisdiction": "Tennessee (county)",
+      "alignment": "abolition",
+      "stage": "vote scheduled",
+      "status": "Discussion at Dec 10 work session; vote scheduled Dec 17, 2026 voting meeting",
+      "last_action_date": "2026-12-07",
+      "source": {
+        "name": "Tennessee Conservative",
+        "url": "https://tennesseeconservativenews.com/abortion-resolution-drawing-national-attention-to-sullivan-county-tennessee/"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "tx-hb575",
+      "bill": "TX HB 575",
+      "name": "Equal-protection bill",
+      "jurisdiction": "Texas",
+      "alignment": "abolition",
+      "stage": "prefiled",
+      "status": "Prefiled for 2027 session (week of Nov 9-14, 2026)",
+      "last_action_date": "2026-11-14",
+      "source": {
+        "name": "Foundation to Abolish Abortion",
+        "url": "https://faa.life/articles/equal-protection-bill-prefiled-in-texas-2027"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "mo-sb4",
+      "bill": "MO SB 4",
+      "name": "Missouri Prenatal Equal Protection Act",
+      "jurisdiction": "Missouri",
+      "alignment": "abolition",
+      "stage": "prefiled",
+      "status": "Prefiled 2026-12-01 for 2027 session",
+      "last_action_date": "2026-12-01",
+      "source": {
+        "name": "Missouri Senate",
+        "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?billid=247&year=2027"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "tx-hb126",
+      "bill": "TX HB 126",
+      "name": "Repeal of abortion ban",
+      "jurisdiction": "Texas",
+      "alignment": "pro-choice",
+      "stage": "prefiled",
+      "status": "Prefiled 2026-11-09 for 90th Legislature (convenes Jan 12, 2027)",
+      "last_action_date": "2026-11-09",
+      "source": {
+        "name": "Dallas Watch News",
+        "url": "https://dallas.twanews.com/story/texas-hb-126-donna-howard-repeal-abortion-ban-trans-youth-care-sb-14"
+      },
+      "topics": []
+    },
+    {
+      "id": "us-pressley",
+      "bill": "Federal abortion-rights bill",
+      "name": "Introduced by Rep. Ayanna Pressley",
+      "jurisdiction": "United States (federal)",
+      "alignment": "pro-choice",
+      "stage": "introduced",
+      "status": "Introduced 2026-12-08; sponsor plans reintroduction in 120th Congress (Jan 2027)",
+      "last_action_date": "2026-12-08",
+      "source": {
+        "name": "Stateline",
+        "url": "https://stateline.org/2026/12/08/democrats-detail-sweeping-abortion-rights-bill-planned-for-new-congress/"
+      },
+      "topics": []
+    },
+    {
+      "id": "pa-rfa",
+      "bill": "PA Reproductive Freedom Act",
+      "name": "Repeal of the Abortion Control Act, plus shield-law package",
+      "jurisdiction": "Pennsylvania",
+      "alignment": "pro-choice",
+      "stage": "memos circulated",
+      "status": "Co-sponsorship memos circulated Dec 4 and Dec 7, 2026; bills not yet drafted per Times Observer",
+      "last_action_date": "2026-12-07",
+      "source": {
+        "name": "Times Observer",
+        "url": "https://www.timesobserver.com/news/local-news/2026/12/senators-push-again-for-abortion-control-act-repeal/"
+      },
+      "topics": []
+    },
+    {
+      "id": "sc-h3081",
+      "bill": "SC H 3081",
+      "name": "South Carolina Prenatal Equal Protection Act",
+      "jurisdiction": "South Carolina",
+      "alignment": "abolition",
+      "stage": "prefiled",
+      "status": "Prefiled 2026-12-10; referred to House Judiciary (7 sponsors)",
+      "last_action_date": "2026-12-10",
+      "source": {
+        "name": "South Carolina Legislature",
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3081"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "sc-h3091",
+      "bill": "SC H 3091",
+      "name": "Anti-Chemical Abortion Pill Trafficking Act",
+      "jurisdiction": "South Carolina",
+      "alignment": "pro-life",
+      "stage": "prefiled",
+      "status": "Prefiled 2026-12-10; referred to House Judiciary",
+      "last_action_date": "2026-12-10",
+      "source": {
+        "name": "South Carolina Legislature",
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3091"
+      },
+      "topics": []
+    },
+    {
+      "id": "tx-hb1431",
+      "bill": "TX HB 1431 / SB 231",
+      "name": "Sexual-assault exception to abortion ban",
+      "jurisdiction": "Texas",
+      "alignment": "pro-choice",
+      "stage": "prefiled",
+      "status": "Prefiled 2026-12-09; awaits referral when session opens Jan 12, 2027",
+      "last_action_date": "2026-12-09",
+      "source": {
+        "name": "Texas Bill Tracker",
+        "url": "https://texasbilltracker.org/bill/2027/HB1431"
+      },
+      "topics": []
+    },
+    {
+      "id": "tn-knox-res",
+      "bill": "Knox County resolution",
+      "name": "Resolution urging equal protection for preborn children",
+      "jurisdiction": "Tennessee (county)",
+      "alignment": "abolition",
+      "stage": "vote scheduled",
+      "status": "On the commission agenda; vote listed for Mon Dec 21, 2026",
+      "last_action_date": "2026-12-14",
+      "source": {
+        "name": "The Public Seat",
+        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "bm-house",
+      "bill": "Bermuda Criminal Code amendment",
+      "name": "Criminal Code (Medical Termination of Pregnancy) Amendment Act 2026",
+      "jurisdiction": "Bermuda",
+      "alignment": "pro-choice",
+      "stage": "passed House",
+      "status": "Passed the House of Assembly Dec 12, 2026",
+      "last_action_date": "2026-12-12",
+      "source": {
+        "name": "Royal Gazette",
+        "url": "https://www.royalgazette.com/health/news/article/20261212/move-on-abortion-law-a-rights-based-approach-mps-hear/"
+      },
+      "topics": []
+    }
+  ],
+  "watch_list": [
+    {
+      "date": "2026-12",
+      "date_label": "Mid-December",
+      "item": "Ohio HB 485 (Baby Olivia Act): governor action pending",
+      "source": {
+        "name": "Statehouse News Bureau",
+        "url": "https://www.statenews.org/government-politics/2026-12-14/advocates-for-gun-rights-abortion-rights-blast-dewines-decisions-on"
+      }
+    },
+    {
+      "date": "2026-12",
+      "date_label": "Mid-December",
+      "item": "FDA expects mifepristone study results; report due by March 2027",
+      "source": {
+        "name": "Center for Reproductive Rights",
+        "url": "https://reproductiverights.org/news/fda-states-its-re-review-of-mifepristone-will-be-complete-in-march-2027/"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "date_label": "Dec 17, 6 PM",
+      "item": "Sullivan County, Tennessee, vote on its equal-protection resolution",
+      "source": {
+        "name": "Tennessee Conservative",
+        "url": "https://tennesseeconservativenews.com/abortion-resolution-drawing-national-attention-to-sullivan-county-tennessee/"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "date_label": "Dec 21",
+      "item": "Knox County, Tennessee, vote on its equal-protection resolution",
+      "source": {
+        "name": "The Public Seat",
+        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "date_label": "Before end of December",
+      "item": "Possible second hearing on Ohio HB 370, which must pass before the session ends",
+      "source": {
+        "name": "Ohio Capital Journal",
+        "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "date_label": "Jan 1, 2027",
+      "item": "Virginia reproductive freedom amendment takes effect (court challenge ongoing)",
+      "source": {
+        "name": "Courthouse News",
+        "url": "https://courthousenews.com/challenge-to-virginia-reproductive-freedom-amendment-can-proceed-for-now/"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "date_label": "Jan 3, 2027",
+      "item": "119th Congress ends; 120th Congress begins",
+      "source": {
+        "name": "Students for Life Action",
+        "url": "https://www.studentsforlifeaction.org/roadmap/"
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "date_label": "Jan 12, 2027",
+      "item": "Texas 90th Legislature convenes",
+      "source": {
+        "name": "Lone Star Standard",
+        "url": "https://lonestarstandard.com/texas-lawmakers-prefile-1-775-measures-for-2027-session-including-no-excuse-mail-voting-and-school-tax-bills"
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "date_label": "Jan 22, 2027",
+      "item": "54th National March for Life, Washington, DC",
+      "source": {
+        "name": "March for Life",
+        "url": "https://marchforlife.org/national-march-for-life/"
+      }
+    },
+    {
+      "date": "2027-03",
+      "date_label": "By March 2027",
+      "item": "FDA mifepristone report due",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/legal/government/abortion-drug-safety-review-will-be-completed-by-march-us-fda-says-2026-10-08/"
+      }
+    },
+    {
+      "date": "2027-04",
+      "date_label": "April 2027 (proposed)",
+      "item": "Proposed trial start in Texas v. Planned Parenthood",
+      "source": {
+        "name": "Texas Tribune",
+        "url": "https://www.texastribune.org/2026/11/08/texas-planned-parenthood-lawsuit-justice-department/"
+      }
+    },
+    {
+      "date": "2028-11-07",
+      "date_label": "Nov 7, 2028",
+      "item": "Massachusetts veto referendum on the 24-week law",
+      "source": {
+        "name": "Ballotpedia News",
+        "url": "https://news.ballotpedia.org/2026/11/20/massachusetts-voters-will-decide-a-veto-referendum-on-the-2028-ballot-the-first-ballot-measure-concerning-abortion-policy-in-the-state-since-1986/"
+      }
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "0",
+      "label": "States that have enacted an equal-protection law, as of mid-2026",
+      "attribution": "Per the Foundation to Abolish Abortion and LegalClarity",
+      "source": {
+        "name": "Deseret News",
+        "url": "https://www.deseret.com/u-s-world/2026/10/02/abolitionists-rising-abortion-protests-dobbs-decision/"
+      }
+    },
+    {
+      "value": "16",
+      "label": "Equal-protection bills backed by the Foundation to Abolish Abortion in 13 states in 2026, with 130+ legislator sponsors",
+      "attribution": "Self-reported by the Foundation to Abolish Abortion",
+      "source": {
+        "name": "Deseret News",
+        "url": "https://www.deseret.com/u-s-world/2026/10/02/abolitionists-rising-abortion-protests-dobbs-decision/"
+      }
+    },
+    {
+      "value": "2",
+      "label": "Tennessee counties with equal-protection resolutions headed to votes in December 2026",
+      "attribution": "Sullivan County (Dec 17) and Knox County (Dec 21)",
+      "source": {
+        "name": "The Public Seat",
+        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+      }
+    },
+    {
+      "value": "1.13M",
+      "label": "Abortions in the formal U.S. health system in 2025, still above the pre-Dobbs level",
+      "attribution": "Guttmacher Institute",
+      "source": {
+        "name": "Guttmacher Institute",
+        "url": "https://www.guttmacher.org/node/300867/printable/print"
+      }
+    }
+  ],
+  "knowledge_base": {
+    "status": "coming-later",
+    "url": "knowledge-base.html",
+    "topics": [
+      {
+        "slug": "equal-protection",
+        "title": "Equal Protection for the Preborn"
+      },
+      {
+        "slug": "abolition-and-pro-life",
+        "title": "Abolition and the Pro-Life Movement"
+      },
+      {
+        "slug": "incrementalism",
+        "title": "Incrementalism"
+      },
+      {
+        "slug": "image-of-god",
+        "title": "The Image of God"
+      },
+      {
+        "slug": "abortion-pill",
+        "title": "The Abortion Pill and Shield Laws"
+      },
+      {
+        "slug": "church-and-state",
+        "title": "Church and Civil Government"
+      },
+      {
+        "slug": "church-response",
+        "title": "How the Church Can Respond"
+      }
+    ]
+  }
+}
