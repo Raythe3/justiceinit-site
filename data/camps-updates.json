@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-14",
-  "source": "Abortion Camps Monitor: digests/2026-12-07-baseline.md, digests/2026-12-14-weekly.md, kb/events.csv, kb/legislation.csv",
-  "latest_digest": "2026-12-14",
+  "generated": "2026-12-21",
+  "source": "Abortion Camps Monitor: digests/2026-12-07-baseline.md, digests/2026-12-14-weekly.md, digests/2026-12-21-weekly.md, kb/events.csv, kb/legislation.csv",
+  "latest_digest": "2026-12-21",
   "digests": [
+    {
+      "id": "2026-12-21",
+      "kind": "weekly",
+      "title": "Week of December 14–21, 2026",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-21",
+      "overview": "Medication abortion policy dominated the week at both the state and federal levels. New York Governor Kathy Hochul signed the Mifepristone Access Act, Pennsylvania expanded Medicaid abortion coverage, and a California judge ordered more than $1 million in penalties against Heartbeat International and RealOptions over “abortion pill reversal” claims. In Washington, Sen. Josh Hawley secured assurances preserving FDA citizen petitions on abortion drugs while lawmakers urged the FDA to restore in-person dispensing safeguards. Abolitionists saw South Carolina Sen. Lee Bright prefile a Senate equal-protection companion bill (S. 241), Abolish Abortion Missouri file a statutory initiative petition, and Sullivan County, Tennessee, commissioners pull their proposed equal-protection resolution from the agenda.",
+      "review": {
+        "status": "approved",
+        "approved_at": "2026-12-21"
+      }
+    },
     {
       "id": "2026-12-14",
       "kind": "weekly",
@@ -2368,9 +2380,399 @@
       "publish": true,
       "monitor_row": 101,
       "review_note": "Private client's name in the monitor's log omitted."
+    },
+    {
+      "id": "2026-12-18-102",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-18",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "New York Governor Hochul signs Mifepristone Access Act (S.8544 / A.9217)",
+      "summary": "Governor Kathy Hochul signed S.8544 / A.9217 into law on Dec 18, protecting the prescription and dispensation of medication abortion drugs in New York against potential federal restrictions.",
+      "jurisdiction": "New York",
+      "sources": [
+        {
+          "name": "Office of the Governor of New York",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protecting-access-abortion-care"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 102
+    },
+    {
+      "id": "2026-12-16-103",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-16",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Pennsylvania expands Medicaid coverage to all medically necessary abortions",
+      "summary": "Pennsylvania Department of Human Services Secretary Dr. Val Arkoosh announced on Dec 16 that state Medicaid now covers all medically necessary abortion services, effective Dec 1, 2026, implementing an April 2026 Commonwealth Court ruling that struck down the state's 1982 funding ban.",
+      "jurisdiction": "Pennsylvania",
+      "sources": [
+        {
+          "name": "Pennsylvania Department of Human Services",
+          "url": "https://www.pa.gov/agencies/dhs/newsroom/shapiro-administration-expands-reproductive-health-care"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 103
+    },
+    {
+      "id": "2026-12-17-104",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-17",
+      "camp": "pro-choice",
+      "type": "statement",
+      "title": "Guttmacher Institute releases pilot findings from Online Medication Abortion Study",
+      "summary": "The Guttmacher Institute published initial findings from its Online Medication Abortion Study on Dec 17, reporting that the vast majority of patients who sought in-person care after ordering medication abortion pills online did so to confirm they were no longer pregnant.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Guttmacher Institute",
+          "url": "https://www.guttmacher.org/node/301030/printable/print"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Pilot study findings reported by the Guttmacher Institute.",
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 104
+    },
+    {
+      "id": "2026-12-17-105",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-17",
+      "camp": "pro-choice",
+      "type": "campaign",
+      "title": "Incoming House Democratic leadership meets with abortion-rights groups on 2027 agenda",
+      "summary": "Abortion-rights advocates met with incoming House Democratic leadership ahead of the 2027 congressional session to map post-midterm legislative priorities.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "ABC News on X",
+          "url": "https://x.com/ABC/status/2134980181810893072"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Reported via ABC News on X.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 105
+    },
+    {
+      "id": "2026-12-17-106",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-17",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Sullivan County, Tennessee, commission pulls equal-protection resolution from agenda",
+      "summary": "After heated public testimony and national attention—including support from state Rep. Bud Hulsey—Sullivan County commissioners removed a proposed abolitionist equal-protection resolution from the Dec 17 agenda via a parliamentary turn. Abolish Abortion Tennessee noted Knox County is also slated to consider a similar resolution.",
+      "jurisdiction": "Tennessee (county)",
+      "sources": [
+        {
+          "name": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/21/heated-sullivan-county-fight-on-abortion-religion-proposal-ends-in-less-dramatic-parliamentary-turn/"
+        },
+        {
+          "name": "WCYB",
+          "url": "https://wcyb.com/news/local/sullivan-county-commissioners-remove-anti-abortion-resolution-from-meeting-agenda"
+        },
+        {
+          "name": "Abolish Abortion Tennessee on X",
+          "url": "https://x.com/_AATN_/status/2133635091389698430"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-and-state"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 106
+    },
+    {
+      "id": "2026-12-15-107",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-15",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "South Carolina Sen. Lee Bright prefiles S. 241, Senate companion to equal-protection bill",
+      "summary": "State Sen. Lee Bright prefiled S. 241 on Dec 15, the Senate version of the South Carolina Prenatal Equal Protection Act and companion to House bill H. 3081, placing equal-protection bills in both chambers ahead of the 2027–2028 session.",
+      "jurisdiction": "South Carolina",
+      "sources": [
+        {
+          "name": "Equal Protection South Carolina on X",
+          "url": "https://x.com/EPSouthCarolina/status/2132956580677288049"
+        },
+        {
+          "name": "South Carolina Legislature (H. 3081)",
+          "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3081.htm"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "S. 241 prefiling reported by Equal Protection South Carolina on X; House companion H. 3081 is on the SC Legislature website.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 107
+    },
+    {
+      "id": "2026-12-16-108",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-16",
+      "camp": "abolition",
+      "type": "ballot",
+      "title": "Abolish Abortion Missouri files equal-protection statutory initiative petition",
+      "summary": "Abolish Abortion Missouri filed a statutory initiative petition with the Missouri Secretary of State on Dec 16 seeking equal protection for the preborn via ballot initiative.",
+      "jurisdiction": "Missouri",
+      "sources": [
+        {
+          "name": "Abolish Abortion Missouri on X",
+          "url": "https://x.com/AAMissouri/status/2133328075706228927"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Filing reported by Abolish Abortion Missouri on X.",
+      "topics": [
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 108
+    },
+    {
+      "id": "2026-12-19-109",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-19",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Sen. Josh Hawley secures FDA citizen-petition assurances on mifepristone",
+      "summary": "Sen. Josh Hawley (R-MO) agreed to back the year-end federal healthcare package after securing assurances preserving the FDA citizen-petition process used to challenge approved drugs including mifepristone. SBA Pro-Life America also cited a lack of abortion-drug dispensing commitments in its opposition to Heidi Overton's FDA confirmation bid.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 109
+    },
+    {
+      "id": "2026-12-16-110",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-16",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "EPPC report prompts lawmakers and pro-life leaders to urge FDA to restore in-person safeguards",
+      "summary": "Following a Dec 16 Ethics & Public Policy Center report asserting a 48% rise in CDC “pregnancy with abortive outcome” maternal deaths after in-person dispensing rules were lifted, four members of Congress and pro-life leaders—including Priests for Life's Frank Pavone—urged the FDA to reinstate in-person safeguards.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Baptist Press",
+          "url": "https://www.baptistpress.com/resource-library/news/lawmakers-call-for-return-of-in-person-safeguards-for-abortion-drugs/"
+        },
+        {
+          "name": "American Family News",
+          "url": "https://afn.net/pro-life/2026/12/17/fda-must-get-to-the-bottom-of-abortion-pill-dangers-restore-safeguards-pavone-says/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "The 48% figure is asserted by the Ethics & Public Policy Center report as covered by Baptist Press and American Family News.",
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 110
+    },
+    {
+      "id": "2026-12-17-111",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-17",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "SBA Pro-Life America's 2028 presidential standard sparks intra-movement debate",
+      "summary": "SBA Pro-Life America's proposed minimum bar for 2028 presidential candidates—opposing abortion from the point a fetus can feel pain—drew pushback from stricter pro-life commentators.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "LifeSiteNews",
+          "url": "https://www.lifesitenews.com/news/pro-life-group-sets-very-low-bar-on-abortion-for-2028-presidential-candidates/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 111
+    },
+    {
+      "id": "2026-12-14-112",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-14",
+      "camp": "cross-camp",
+      "type": "litigation",
+      "title": "California judge rules against Heartbeat International and RealOptions over “abortion pill reversal” claims",
+      "summary": "Alameda County Superior Court Judge Patrick R. McKinney II ruled on Dec 14 that Heartbeat International and RealOptions made false and misleading statements promoting “abortion pill reversal,” rejected their First Amendment defenses, and ordered more than $1 million in civil penalties and an injunction—pitting state consumer-protection enforcement against national pregnancy-center networks.",
+      "jurisdiction": "California",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392"
+        },
+        {
+          "name": "MedPage Today / AP",
+          "url": "https://www.medpagetoday.com/obgyn/abortion/124329"
+        },
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/15/court-bans-pro-life-pregnancy-centers-from-using-abortion-pill-reversal/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 112
+    },
+    {
+      "id": "2026-12-19-113",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-19",
+      "camp": "cross-camp",
+      "type": "legislation",
+      "title": "Medication abortion tug-of-war intensifies across states and Washington",
+      "summary": "Within 72 hours, New York enacted state-level mifepristone protections (Dec 18) and the Guttmacher Institute published online pill follow-up data (Dec 17), while the Ethics & Public Policy Center (Dec 16), members of Congress (Dec 17), and Sen. Josh Hawley (Dec 19) pressed to preserve FDA challenge mechanisms and restore in-person dispensing rules ahead of the FDA's March 2027 safety review.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Office of the Governor of New York",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protecting-access-abortion-care"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill"
+        },
+        {
+          "name": "Baptist Press",
+          "url": "https://www.baptistpress.com/resource-library/news/lawmakers-call-for-return-of-in-person-safeguards-for-abortion-drugs/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 113
+    },
+    {
+      "id": "2026-12-19-114",
+      "digest_id": "2026-12-21",
+      "date": "2026-12-19",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Abolitionist commentators at AmericaFest critique “second victim” framing and 2028 candidate standards",
+      "summary": "At AmericaFest (Dec 19–20) and online, abolitionist commentators criticized traditional pro-life “second victim” framing and incrementalist 2028 candidate standards such as SBA Pro-Life America's pain-capable bar.",
+      "jurisdiction": "United States",
+      "sources": [],
+      "verification": "unverified",
+      "attribution": null,
+      "topics": [
+        "abolition-and-pro-life",
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 114,
+      "held_reason": "No source URL provided in the Dec 21 digest or events log (unverified)."
     }
   ],
   "tracker": [
+    {
+      "id": "ny-s8544",
+      "bill": "NY S.8544 / A.9217",
+      "name": "Mifepristone Access Act",
+      "jurisdiction": "New York",
+      "alignment": "pro-choice",
+      "stage": "signed",
+      "status": "Signed into law by Gov. Kathy Hochul on Dec 18, 2026, protecting prescription and dispensation of medication abortion drugs",
+      "last_action_date": "2026-12-18",
+      "source": {
+        "name": "Office of the Governor of New York",
+        "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protecting-access-abortion-care"
+      },
+      "topics": [
+        "abortion-pill"
+      ]
+    },
+    {
+      "id": "sc-s241",
+      "bill": "SC S. 241",
+      "name": "South Carolina Prenatal Equal Protection Act (Senate companion)",
+      "jurisdiction": "South Carolina",
+      "alignment": "abolition",
+      "stage": "prefiled",
+      "status": "Prefiled Dec 15, 2026 by Sen. Lee Bright for the 2027–2028 session; Senate companion to H. 3081",
+      "last_action_date": "2026-12-15",
+      "source": {
+        "name": "Equal Protection South Carolina on X",
+        "url": "https://x.com/EPSouthCarolina/status/2132956580677288049"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
+    {
+      "id": "mo-ip-2027",
+      "bill": "MO Equal Protection IP",
+      "name": "Missouri Equal Protection Statutory Initiative Petition",
+      "jurisdiction": "Missouri",
+      "alignment": "abolition",
+      "stage": "filed",
+      "status": "Filed Dec 16, 2026 with Missouri Secretary of State by Abolish Abortion Missouri",
+      "last_action_date": "2026-12-16",
+      "source": {
+        "name": "Abolish Abortion Missouri on X",
+        "url": "https://x.com/AAMissouri/status/2133328075706228927"
+      },
+      "topics": [
+        "equal-protection"
+      ]
+    },
     {
       "id": "oh-hb370",
       "bill": "OH HB 370",
@@ -2742,12 +3144,12 @@
       "name": "Prenatal Equal Protection Resolution",
       "jurisdiction": "Tennessee (county)",
       "alignment": "abolition",
-      "stage": "vote scheduled",
-      "status": "Discussion at Dec 10 work session; vote scheduled Dec 17, 2026 voting meeting",
-      "last_action_date": "2026-12-07",
+      "stage": "pulled from agenda",
+      "status": "Removed from the Dec 17, 2026 agenda via parliamentary turn after heated public testimony (Tennessee Lookout, WCYB)",
+      "last_action_date": "2026-12-17",
       "source": {
-        "name": "Tennessee Conservative",
-        "url": "https://tennesseeconservativenews.com/abortion-resolution-drawing-national-attention-to-sullivan-county-tennessee/"
+        "name": "Tennessee Lookout",
+        "url": "https://tennesseelookout.com/2026/12/21/heated-sullivan-county-fight-on-abortion-religion-proposal-ends-in-less-dramatic-parliamentary-turn/"
       },
       "topics": [
         "equal-protection"
@@ -2932,15 +3334,6 @@
       }
     },
     {
-      "date": "2026-12-17",
-      "date_label": "Dec 17, 6 PM",
-      "item": "Sullivan County, Tennessee, vote on its equal-protection resolution",
-      "source": {
-        "name": "Tennessee Conservative",
-        "url": "https://tennesseeconservativenews.com/abortion-resolution-drawing-national-attention-to-sullivan-county-tennessee/"
-      }
-    },
-    {
       "date": "2026-12-21",
       "date_label": "Dec 21",
       "item": "Knox County, Tennessee, vote on its equal-protection resolution",
@@ -2956,6 +3349,24 @@
       "source": {
         "name": "Ohio Capital Journal",
         "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
+      }
+    },
+    {
+      "date": "2027-01",
+      "date_label": "Early 2027",
+      "item": "Missouri Secretary of State review and ballot-title process for Equal Protection Initiative Petition",
+      "source": {
+        "name": "Abolish Abortion Missouri on X",
+        "url": "https://x.com/AAMissouri/status/2133328075706228927"
+      }
+    },
+    {
+      "date": "2027-01",
+      "date_label": "Early 2027",
+      "item": "Potential appeal by Heartbeat International and RealOptions after California “abortion pill reversal” ruling",
+      "source": {
+        "name": "POLITICO",
+        "url": "https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392"
       }
     },
     {
@@ -3042,12 +3453,12 @@
       }
     },
     {
-      "value": "2",
-      "label": "Tennessee counties with equal-protection resolutions headed to votes in December 2026",
-      "attribution": "Sullivan County (Dec 17) and Knox County (Dec 21)",
+      "value": "$1M+",
+      "label": "Civil penalties ordered against Heartbeat International and RealOptions in California's “abortion pill reversal” ruling (Dec 14)",
+      "attribution": "Alameda County Superior Court ruling, per POLITICO and AP",
       "source": {
-        "name": "The Public Seat",
-        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+        "name": "POLITICO",
+        "url": "https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392"
       }
     },
     {
