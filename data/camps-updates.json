@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-21",
-  "source": "Abortion Camps Monitor: digests/2026-12-07-baseline.md, digests/2026-12-14-weekly.md, digests/2026-12-21-weekly.md, kb/events.csv, kb/legislation.csv",
-  "latest_digest": "2026-12-21",
+  "generated": "2026-12-28",
+  "source": "Abortion Camps Monitor: digests/2026-12-07-baseline.md, digests/2026-12-14-weekly.md, digests/2026-12-21-weekly.md, digests/2026-12-28-weekly.md, kb/events.csv, kb/legislation.csv",
+  "latest_digest": "2026-12-28",
   "digests": [
+    {
+      "id": "2026-12-28",
+      "kind": "weekly",
+      "title": "Week of December 21–28, 2026",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-28",
+      "overview": "The holiday week of Dec 21–28, 2026 was lighter than usual but not empty. Courts drove much of the pro-choice news: a federal judge in Maryland struck down new Title X grant conditions, and the Montana Supreme Court upheld a block on limits to Medicaid abortion coverage. On the abolition side, the Knox County, Tennessee commission voted 10–1 to remove an equal-protection resolution from its agenda without a vote, as Sullivan County had done the week before. Pro-life news included SBA Pro-Life America's 2028 candidate standard, the closure of a Kansas abortion clinic, new filings in Florida v. FDA and the Florida legislature, and confirmation that Ohio Gov. Mike DeWine signed HB 485 (the Baby Olivia Act). At AmericaFest, pro-life and abolitionist leaders clashed publicly over criminal penalties for women.",
+      "review": {
+        "status": "approved",
+        "approved_at": "2026-12-28"
+      }
+    },
     {
       "id": "2026-12-21",
       "kind": "weekly",
@@ -34,6 +46,385 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-21-115",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-21",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Federal judge in Maryland strikes down Trump administration's Title X grant conditions",
+      "summary": "A federal judge in Maryland (Judge Deborah Boardman, per LifeNews) struck down the Trump administration's new Title X family-planning grant conditions, siding with 23 Democratic-led states. The ruling drew statements from both abortion-rights officials and pro-life critics.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "California Attorney General",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-victory-protecting-title-x-family-planning"
+        },
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/22/judge-blocks-trump-from-ending-grants-to-planned-parenthood/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "church-and-state"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 115
+    },
+    {
+      "id": "2026-12-22-116",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-22",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Montana Supreme Court upholds permanent block on Medicaid abortion limits",
+      "summary": "The Montana Supreme Court upheld the permanent block on state laws and a rule limiting Medicaid coverage of abortion, ruling on state constitutional privacy and equal-protection grounds. The Center for Reproductive Rights announced the ruling Dec 23.",
+      "jurisdiction": "Montana",
+      "sources": [
+        {
+          "name": "Center for Reproductive Rights",
+          "url": "https://reproductiverights.org/news/montana-medicaid-abortion/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 116
+    },
+    {
+      "id": "2026-12-117",
+      "digest_id": "2026-12-28",
+      "date": "2026-12",
+      "camp": "pro-choice",
+      "type": "legislation",
+      "title": "Georgia Democrats plan push to change six-week abortion ban ahead of Jan 11 session",
+      "summary": "Ahead of Georgia's Jan 11, 2027 legislative session, Democrats plan to push changes to the state's six-week abortion ban. Rep. Shea Roberts said Democrats are two Senate votes short of changing the ban, while Sen. Ed Setzler said he will defend the law.",
+      "jurisdiction": "Georgia",
+      "sources": [
+        {
+          "name": "FOX 5 Atlanta",
+          "url": "https://www.fox5atlanta.com/news/georgia-abortion-law-democrats-push-changes-ahead-2027-session"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 117
+    },
+    {
+      "id": "2026-12-22-118",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-22",
+      "camp": "pro-choice",
+      "type": "campaign",
+      "title": "Louisiana Abortion Fund appeals for donations to resume direct aid in 2027",
+      "summary": "A Dec 22 fundraising appeal states that the Louisiana Abortion Fund stopped providing direct aid at the end of 2025 and is seeking funds to resume limited assistance in 2027.",
+      "jurisdiction": "Louisiana",
+      "sources": [
+        {
+          "name": "Organizing My Thoughts",
+          "url": "https://organizingmythoughts.org/before-the-year-ends-lets-help-save-louisianas-last-abortion-fund/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Per a Dec 22 fundraising appeal published on Organizing My Thoughts.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 118
+    },
+    {
+      "id": "2026-12-18-119",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-18",
+      "camp": "pro-choice",
+      "type": "litigation",
+      "title": "Bexar County judge allows wrongful-death lawsuit over Texas abortion ban to proceed",
+      "summary": "A Bexar County, Texas, judge allowed a family's wrongful-death lawsuit blaming the Texas abortion ban for a San Antonio woman's death to proceed. The ruling came Dec 18, just before this digest window, and was reported Dec 21.",
+      "jurisdiction": "Texas",
+      "sources": [
+        {
+          "name": "San Antonio Current / Texas Tribune",
+          "url": "https://www.sacurrent.com/news/texas-news/lawsuit-blaming-texas-abortion-ban-for-san-antonio-womans-death-can-continue-judge-rules/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 119
+    },
+    {
+      "id": "2026-12-21-120",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-21",
+      "camp": "abolition",
+      "type": "legislation",
+      "title": "Knox County, Tennessee commission removes equal-protection resolution (R-26-12-913) from agenda",
+      "summary": "The Knox County Commission voted 10–1 on Dec 21 to remove Commissioner Andy Fox's equal-protection resolution (R-26-12-913) from its agenda, preventing a vote. The move followed Sullivan County's similar removal of an equal-protection resolution the week before.",
+      "jurisdiction": "Tennessee (Knox County)",
+      "sources": [
+        {
+          "name": "Knox News",
+          "url": "https://www.knoxnews.com/story/news/politics/2026/12/22/knox-county-commissioners-refuse-to-debate-anti-abortion-resolution/93297382007/"
+        },
+        {
+          "name": "Abolish Abortion Tennessee",
+          "url": "http://www.abolishabortiontn.org/"
+        },
+        {
+          "name": "Tennessee Conservative",
+          "url": "https://tennesseeconservativenews.com/knox-county-commission-purges-equal-protection-of-life-resolution-from-meeting-agenda/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "equal-protection",
+        "church-and-state"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 120
+    },
+    {
+      "id": "2026-12-23-121",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-23",
+      "camp": "abolition",
+      "type": "statement",
+      "title": "Foundation to Abolish Abortion posts AmericaFest attendee poll on criminal penalties",
+      "summary": "The Foundation to Abolish Abortion published poll results from AmericaFest attendees regarding criminal penalties for abortion, including whether women who obtain abortions should face criminal liability.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "Foundation to Abolish Abortion on X",
+          "url": "https://x.com/AbolitionistFAA/status/2135861109881987432"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Self-reported attendee poll posted by the Foundation to Abolish Abortion on X.",
+      "topics": [
+        "equal-protection",
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 121
+    },
+    {
+      "id": "2026-12-22-122",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-22",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "SBA Pro-Life America sets 2028 GOP presidential standard tied to federal abortion limits",
+      "summary": "SBA Pro-Life America president Marjorie Dannenfelser said the 2028 Republican presidential nominee must commit to federal abortion limits, announcing an Iowa caucusgoer pledge tied to a roughly 12-week standard and noting a South Carolina pledge is planned.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "The Daily Signal",
+          "url": "https://www.dailysignal.com/2026/12/22/top-pro-life-org-says-movement-will-fail-unless-next-gop-president-protects-unborn/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "abolition-and-pro-life"
+      ],
+      "featured": true,
+      "publish": true,
+      "monitor_row": 122
+    },
+    {
+      "id": "2026-12-23-123",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-23",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Overland Park, Kansas abortion clinic closes after 48 years",
+      "summary": "The Center for Women's Health abortion clinic in Overland Park, Kansas, closed, citing financial pressures. Kansans for Life and Operation Rescue issued statements welcoming the closure.",
+      "jurisdiction": "Kansas",
+      "sources": [
+        {
+          "name": "LifeNews",
+          "url": "https://www.lifenews.com/2026/12/23/abortion-biz-that-killed-babies-for-48-years-shuts-down/"
+        }
+      ],
+      "verification": "attributed",
+      "attribution": "Reported by LifeNews with statements from Kansans for Life and Operation Rescue.",
+      "topics": [],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 123
+    },
+    {
+      "id": "2026-12-22-124",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-22",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "Florida and Texas oppose FDA reconsideration motion in mifepristone case",
+      "summary": "In Florida v. FDA, Florida and Texas filed their response on Dec 22 opposing the FDA's Dec 18 motion for reconsideration in the federal mifepristone litigation.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "Georgetown Law Litigation Tracker",
+          "url": "https://litigationtracker.law.georgetown.edu/litigation/state-of-florida-et-al-v-food-and-drug-administration-et-al/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 124
+    },
+    {
+      "id": "2026-12-27-125",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-27",
+      "camp": "pro-life",
+      "type": "statement",
+      "title": "Washington Times report on pro-life criticism of Trump administration over abortion pills",
+      "summary": "A Washington Times article titled \"Pro-lifers accuse Trump of doing nothing to stop abortion pills\" was logged from search snippets; the full article could not be read because the page returned HTTP 403.",
+      "jurisdiction": "United States (federal)",
+      "sources": [
+        {
+          "name": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/pro-lifers-accuse-trump-nothing-stop-abortion-pills/"
+        }
+      ],
+      "verification": "unverified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": false,
+      "monitor_row": 125,
+      "held_reason": "Headline and search snippets only; the Washington Times page returned HTTP 403 and the full article was not read."
+    },
+    {
+      "id": "2026-12-18-126",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-18",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Florida Sen. Erin Grall files SB 112 allowing wrongful-death suits for unborn children",
+      "summary": "Sen. Erin Grall filed Florida SB 112 on Dec 18 (covered Dec 21–22) for the 2027 legislative session opening Mar 2, 2027. The bill allows civil wrongful-death lawsuits for unborn children while barring suits against the mother.",
+      "jurisdiction": "Florida",
+      "sources": [
+        {
+          "name": "Florida Senate",
+          "url": "https://www.flsenate.gov/Session/Bill/2027/112"
+        },
+        {
+          "name": "Tallahassee Democrat",
+          "url": "https://www.tallahassee.com/story/news/state/2026/12/22/will-florida-ok-lawsuits-over-wrongful-deaths-of-unborn-children/93338633007/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "abolition-and-pro-life"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 126
+    },
+    {
+      "id": "2026-12-127",
+      "digest_id": "2026-12-28",
+      "date": "2026-12",
+      "camp": "pro-life",
+      "type": "litigation",
+      "title": "California “abortion pill reversal” ruling reported as tentative; Thomas More Society plans appeal",
+      "summary": "Follow-up coverage of the California lawsuit against Heartbeat International and RealOptions reports that the Alameda County Superior Court's $1 million-plus penalty ruling is tentative and that the Thomas More Society plans to appeal.",
+      "jurisdiction": "California",
+      "sources": [
+        {
+          "name": "CBN News",
+          "url": "https://cbn.com/news/us/2-pro-life-non-profits-facing-1-million-fines-promoting-abortion-pill-reversal"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abortion-pill"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 127
+    },
+    {
+      "id": "2026-12-15-128",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-15",
+      "camp": "pro-life",
+      "type": "legislation",
+      "title": "Ohio Governor DeWine signs HB 485 (Baby Olivia Act)",
+      "summary": "Ohio Governor Mike DeWine signed HB 485 (the Baby Olivia Act) on Dec 15, 2026, per the Ohio Legislature's official bill tracker. The law takes effect March 16, 2027.",
+      "jurisdiction": "Ohio",
+      "sources": [
+        {
+          "name": "Ohio Legislature",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb485"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "incrementalism",
+        "image-of-god"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 128
+    },
+    {
+      "id": "2026-12-24-129",
+      "digest_id": "2026-12-28",
+      "date": "2026-12-24",
+      "camp": "cross-camp",
+      "type": "statement",
+      "title": "Pro-life and abolitionist leaders clash at AmericaFest over criminal penalties for women",
+      "summary": "At AmericaFest, Students for Life of America president Kristan Hawkins clashed publicly with abolitionists over whether women should face criminal penalties for abortion. The Washington Examiner framed the exchange as a feud between Hawkins and Foundation to Abolish Abortion president Bradley Pierce.",
+      "jurisdiction": "United States",
+      "sources": [
+        {
+          "name": "LifeSiteNews",
+          "url": "https://www.lifesitenews.com/news/kristan-hawkins-abolitionists-debate-whether-pro-life-laws-should-punish-women/"
+        },
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/healthcare/4844121/anti-abortion-activists-feud-womens-rights/"
+        }
+      ],
+      "verification": "verified",
+      "attribution": null,
+      "topics": [
+        "abolition-and-pro-life",
+        "equal-protection"
+      ],
+      "featured": false,
+      "publish": true,
+      "monitor_row": 129
+    },
     {
       "id": "2026-12-08-001",
       "digest_id": "2026-12-07",
@@ -2723,6 +3114,24 @@
   ],
   "tracker": [
     {
+      "id": "fl-sb112",
+      "bill": "FL SB 112",
+      "name": "Wrongful death of unborn children",
+      "jurisdiction": "Florida",
+      "alignment": "pro-life",
+      "stage": "prefiled",
+      "status": "Filed Dec 18, 2026 by Sen. Erin Grall for the 2027 session (opens Mar 2, 2027); bars suits against the mother",
+      "last_action_date": "2026-12-18",
+      "source": {
+        "name": "Florida Senate",
+        "url": "https://www.flsenate.gov/Session/Bill/2027/112"
+      },
+      "topics": [
+        "incrementalism",
+        "abolition-and-pro-life"
+      ]
+    },
+    {
       "id": "ny-s8544",
       "bill": "NY S.8544 / A.9217",
       "name": "Mifepristone Access Act",
@@ -2746,11 +3155,11 @@
       "jurisdiction": "South Carolina",
       "alignment": "abolition",
       "stage": "prefiled",
-      "status": "Prefiled Dec 15, 2026 by Sen. Lee Bright for the 2027–2028 session; Senate companion to H. 3081",
+      "status": "Prefiled Dec 15, 2026 by Sen. Lee Bright for the 2027–2028 session; referred to Judiciary (no status change as of Dec 28, 2026)",
       "last_action_date": "2026-12-15",
       "source": {
-        "name": "Equal Protection South Carolina on X",
-        "url": "https://x.com/EPSouthCarolina/status/2132956580677288049"
+        "name": "South Carolina Legislature",
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/241.htm"
       },
       "topics": [
         "equal-protection"
@@ -2780,11 +3189,11 @@
       "jurisdiction": "Ohio",
       "alignment": "abolition",
       "stage": "committee",
-      "status": "First hearing 2026-12-08 in House Judiciary; no second hearing found as of 2026-12-14; must pass by end of December (Ohio Capital Journal)",
+      "status": "First hearing 2026-12-08; still in House Judiciary as of Dec 28, 2026; must pass before session ends (Ohio Legislature)",
       "last_action_date": "2026-12-08",
       "source": {
-        "name": "Ohio Capital Journal",
-        "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
+        "name": "Ohio Legislature",
+        "url": "https://www.legislature.ohio.gov/legislation/136/hb370"
       },
       "topics": [
         "equal-protection"
@@ -2826,12 +3235,12 @@
       "name": "Baby Olivia Act",
       "jurisdiction": "Ohio",
       "alignment": "pro-life",
-      "stage": "awaiting governor",
-      "status": "Sent to Gov. DeWine 2026-12-03; no action reported as of 2026-12-14 (Statehouse News Bureau)",
-      "last_action_date": "2026-12-03",
+      "stage": "signed",
+      "status": "Signed by Gov. Mike DeWine on Dec 15, 2026; takes effect March 16, 2027 (Ohio Legislature)",
+      "last_action_date": "2026-12-15",
       "source": {
-        "name": "Statehouse News Bureau",
-        "url": "https://www.statenews.org/government-politics/2026-12-14/advocates-for-gun-rights-abortion-rights-blast-dewines-decisions-on"
+        "name": "Ohio Legislature",
+        "url": "https://www.legislature.ohio.gov/legislation/136/hb485"
       },
       "topics": []
     },
@@ -3241,11 +3650,11 @@
       "jurisdiction": "South Carolina",
       "alignment": "abolition",
       "stage": "prefiled",
-      "status": "Prefiled 2026-12-10; referred to House Judiciary (7 sponsors)",
+      "status": "Prefiled 2026-12-10; still in House Judiciary as of Dec 28, 2026 (7 sponsors)",
       "last_action_date": "2026-12-10",
       "source": {
         "name": "South Carolina Legislature",
-        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3081"
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/3081.htm"
       },
       "topics": [
         "equal-protection"
@@ -3283,16 +3692,16 @@
     },
     {
       "id": "tn-knox-res",
-      "bill": "Knox County resolution",
+      "bill": "Knox County Res. R-26-12-913",
       "name": "Resolution urging equal protection for preborn children",
       "jurisdiction": "Tennessee (county)",
       "alignment": "abolition",
-      "stage": "vote scheduled",
-      "status": "On the commission agenda; vote listed for Mon Dec 21, 2026",
-      "last_action_date": "2026-12-14",
+      "stage": "pulled from agenda",
+      "status": "Commission voted 10–1 on Dec 21, 2026 to remove Commissioner Andy Fox's equal-protection resolution from its agenda without a vote (Knox News)",
+      "last_action_date": "2026-12-21",
       "source": {
-        "name": "The Public Seat",
-        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
+        "name": "Knox News",
+        "url": "https://www.knoxnews.com/story/news/politics/2026/12/22/knox-county-commissioners-refuse-to-debate-anti-abortion-resolution/93297382007/"
       },
       "topics": [
         "equal-protection"
@@ -3316,63 +3725,18 @@
   ],
   "watch_list": [
     {
-      "date": "2026-12",
-      "date_label": "Mid-December",
-      "item": "Ohio HB 485 (Baby Olivia Act): governor action pending",
-      "source": {
-        "name": "Statehouse News Bureau",
-        "url": "https://www.statenews.org/government-politics/2026-12-14/advocates-for-gun-rights-abortion-rights-blast-dewines-decisions-on"
-      }
-    },
-    {
-      "date": "2026-12",
-      "date_label": "Mid-December",
-      "item": "FDA expects mifepristone study results; report due by March 2027",
-      "source": {
-        "name": "Center for Reproductive Rights",
-        "url": "https://reproductiverights.org/news/fda-states-its-re-review-of-mifepristone-will-be-complete-in-march-2027/"
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "date_label": "Dec 21",
-      "item": "Knox County, Tennessee, vote on its equal-protection resolution",
-      "source": {
-        "name": "The Public Seat",
-        "url": "https://thepublicseat.com/knox-county-commission/commission-ask-state-abolish-abortion/"
-      }
-    },
-    {
       "date": "2026-12-31",
       "date_label": "Before end of December",
-      "item": "Possible second hearing on Ohio HB 370, which must pass before the session ends",
+      "item": "Possible action on Ohio HB 370 (still in House Judiciary; must pass before session ends)",
       "source": {
-        "name": "Ohio Capital Journal",
-        "url": "https://ohiocapitaljournal.com/2026/12/10/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/"
-      }
-    },
-    {
-      "date": "2027-01",
-      "date_label": "Early 2027",
-      "item": "Missouri Secretary of State review and ballot-title process for Equal Protection Initiative Petition",
-      "source": {
-        "name": "Abolish Abortion Missouri on X",
-        "url": "https://x.com/AAMissouri/status/2133328075706228927"
-      }
-    },
-    {
-      "date": "2027-01",
-      "date_label": "Early 2027",
-      "item": "Potential appeal by Heartbeat International and RealOptions after California “abortion pill reversal” ruling",
-      "source": {
-        "name": "POLITICO",
-        "url": "https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392"
+        "name": "Ohio Legislature",
+        "url": "https://www.legislature.ohio.gov/legislation/136/hb370"
       }
     },
     {
       "date": "2027-01-01",
       "date_label": "Jan 1, 2027",
-      "item": "Virginia reproductive freedom amendment takes effect (court challenge ongoing)",
+      "item": "Virginia reproductive freedom amendment takes effect (Tazewell County court challenge ongoing)",
       "source": {
         "name": "Courthouse News",
         "url": "https://courthousenews.com/challenge-to-virginia-reproductive-freedom-amendment-can-proceed-for-now/"
@@ -3388,12 +3752,57 @@
       }
     },
     {
+      "date": "2027-01-05",
+      "date_label": "Jan 5, 2027",
+      "item": "End Abortion Now pastors' event, Indianapolis",
+      "source": {
+        "name": "End Abortion Now",
+        "url": "https://endabortionnow.com/"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "date_label": "Jan 8, 2027",
+      "item": "Supreme Court conference on Louisiana v. New York (22O165)",
+      "source": {
+        "name": "U.S. Supreme Court Docket",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/22o165.html"
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "date_label": "Jan 11, 2027",
+      "item": "Georgia 2027 legislative session opens (Democrats plan push on six-week ban)",
+      "source": {
+        "name": "FOX 5 Atlanta",
+        "url": "https://www.fox5atlanta.com/news/georgia-abortion-law-democrats-push-changes-ahead-2027-session"
+      }
+    },
+    {
       "date": "2027-01-12",
       "date_label": "Jan 12, 2027",
-      "item": "Texas 90th Legislature convenes",
+      "item": "South Carolina and Texas 2027 legislative sessions open (SC S. 241 / H. 3081; TX HB 575)",
       "source": {
-        "name": "Lone Star Standard",
-        "url": "https://lonestarstandard.com/texas-lawmakers-prefile-1-775-measures-for-2027-session-including-no-excuse-mail-voting-and-school-tax-bills"
+        "name": "South Carolina Legislature",
+        "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/241.htm"
+      }
+    },
+    {
+      "date": "2027-01",
+      "date_label": "Early 2027",
+      "item": "Missouri Secretary of State review of Equal Protection Initiative Petition (SOS site timed out Dec 28)",
+      "source": {
+        "name": "Abolish Abortion Missouri on X",
+        "url": "https://x.com/AAMissouri/status/2133328075706228927"
+      }
+    },
+    {
+      "date": "2027-01",
+      "date_label": "Early 2027",
+      "item": "Planned appeal by Thomas More Society in California “abortion pill reversal” case (ruling tentative)",
+      "source": {
+        "name": "CBN News",
+        "url": "https://cbn.com/news/us/2-pro-life-non-profits-facing-1-million-fines-promoting-abortion-pill-reversal"
       }
     },
     {
@@ -3406,9 +3815,18 @@
       }
     },
     {
+      "date": "2027-03-02",
+      "date_label": "Mar 2, 2027",
+      "item": "Florida 2027 legislative session opens (SB 112 wrongful-death bill)",
+      "source": {
+        "name": "Florida Senate",
+        "url": "https://www.flsenate.gov/Session/Bill/2027/112"
+      }
+    },
+    {
       "date": "2027-03",
       "date_label": "By March 2027",
-      "item": "FDA mifepristone report due",
+      "item": "FDA mifepristone review report due",
       "source": {
         "name": "Reuters",
         "url": "https://www.reuters.com/legal/government/abortion-drug-safety-review-will-be-completed-by-march-us-fda-says-2026-10-08/"
@@ -3454,11 +3872,11 @@
     },
     {
       "value": "$1M+",
-      "label": "Civil penalties ordered against Heartbeat International and RealOptions in California's “abortion pill reversal” ruling (Dec 14)",
-      "attribution": "Alameda County Superior Court ruling, per POLITICO and AP",
+      "label": "Civil penalties in California's tentative “abortion pill reversal” ruling against Heartbeat International and RealOptions (appeal planned)",
+      "attribution": "Alameda County Superior Court tentative ruling, per POLITICO and CBN News",
       "source": {
-        "name": "POLITICO",
-        "url": "https://www.politico.com/news/2026/12/14/california-judge-finds-abortion-reversal-claims-false-and-misleading-01210392"
+        "name": "CBN News",
+        "url": "https://cbn.com/news/us/2-pro-life-non-profits-facing-1-million-fines-promoting-abortion-pill-reversal"
       }
     },
     {
